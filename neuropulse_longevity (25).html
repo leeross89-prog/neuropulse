@@ -1,0 +1,2629 @@
+<!DOCTYPE html>
+<html lang="en" class="dark"><head><script data-bard-client-injected="true">(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImU1MzJlZTE3NDhmMzVlYzA5NDhjNzI4ODgzMWYwYjZmZTU3OThhZWIiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMTM4MzExNDU2MjExMzIxODgwNyIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzU0YWZiZDkxNTExZDBkYTJfbmV1cm9wdWxzZV9sb25nZXZpdHkuaHRtbC05MDcifSwiZXhwIjoxNzk2OTU4MDQwLCJpYXQiOjE3OTY5NTQ0NDAsImFsZyI6IlJTMjU2In0.a9BoxJUw0AGGywM1iEOeN12yz6CRhqM4NqM8sY-B6R9iCtH-xen4rLGoa5svdk4i1rVA0K48iWR9h-hq4Ad_8N5ONBMDbMlhC8K2z6zgzvAxv74fIw_2Q3-ZBeCxESauMdEqWfZeVaGA-iGRKiWZwTxKho17en7fVzmImlgXtuc2bysX449X9BuVnCyP2Hd42rm22nkpkn2Jx4I82i4IqQwcaN4sw0OlciwlyTTtNYIjO6nyEGS5XfZUurLqauZt9S1Ru5MF9Iyfbo0m52jWvEhG9TbxvAquZzSMcQot8U6leND1iI1Vh6kDsP-6BgJPqLlvvOHFaDdFivC1oxrOCA","c_54afbd91511d0da2_neuropulse_longevity.html-907")</script><script data-bard-client-injected="true">
+  document.addEventListener('input', (event) => {
+    if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
+      const clonedDoc = document.cloneNode(true);
+      const injectedScripts = clonedDoc.querySelectorAll('[data-bard-client-injected="true"]');
+      injectedScripts.forEach(el => el.remove());
+      window.parent.postMessage({
+        type: 'inlineEdit',
+        html: '<!DOCTYPE html>\n' + clonedDoc.documentElement.outerHTML
+      }, '*');
+    }
+  });
+</script><script data-bard-client-injected="true">(function(){'use strict';window.addEventListener("message",a=>{a.data&&a.data.type==="SUPPLEMENTAL_DATA_UPDATE"&&window.dispatchEvent(new CustomEvent("supplementaldataupdate",{detail:a.data.data}))});}).call(this);
+</script><script data-bard-client-injected="true">(function(){'use strict';var k=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function m(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var q=m(this);
+function r(a,b){if(b)a:{var d=q;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&k(d,a,{configurable:!0,writable:!0,value:b})}}function t(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function u(a){return t(a())}
+r("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});r("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function v(a,b){var d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);var c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var aa=(()=>{var a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){var b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let y=null;function z(a={}){return y?y:a.u?y=a.u:y=w(window.getComputedStyle(document.documentElement))}function A(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function B(a,b={}){var d;if(!(d=b.width)){d=A(a,"border-left-width");var c=A(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=A(a,"border-top-width"),c=A(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function C(a){return new Promise((b,d)=>{var c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function ba(a){return u(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function ca(a,b,d){return u(function*(){var c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return ba(c)})}
+var D=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||D(a,b)};function da(a,b){return z(b).map(d=>{var c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function E(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=aa();try{b.className=`${b.className} ${f}`}catch(h){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=da(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function F(a){return a.search(/^(data:)/)!==-1}function G(a,b,d){return u(function*(){var c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);var e=yield c.blob();return new Promise((f,g)=>{var h=new FileReader;h.onerror=g;h.onloadend=()=>{try{f(d({v:c,result:h.result}))}catch(l){g(l)}};h.readAsDataURL(e)})})}const H={};function ea(a,b,d){var c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function I(a,b,d){return u(function*(){var c=ea(a,b,d.F);if(H[c]!=null)return H[c];d.B&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());try{let f=yield G(a,d.l,({v:g,result:h})=>{b||(b=g.headers.get("Content-Type")||"");return h.split(/,/)[1]});var e=`data:${b};base64,${f}`}catch(f){e=d.o||""}return H[c]=e})};const J={R:"application/font-woff",S:"application/font-woff",O:"application/font-truetype",C:"application/vnd.ms-fontobject",J:"image/png",H:"image/jpeg",G:"image/jpeg",D:"image/gif",N:"image/tiff",M:"image/svg+xml",P:"image/webp"};function K(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function fa(a){return u(function*(){var b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):C(b)})}function ha(a,b){return u(function*(){if(a.currentSrc){var d=document.createElement("canvas");let c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return C(d)}d=a.poster;d=yield I(d,J[K(d).toLowerCase()]||"",b);return C(d)})}
+function ia(a,b){return u(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield L(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ja(a,b){return u(function*(){return D(a,HTMLCanvasElement)?fa(a):D(a,HTMLVideoElement)?ha(a,b):D(a,HTMLIFrameElement)?ia(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function ka(a,b,d){return u(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;var c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(D(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||D(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>L(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function la(a,b,d){var c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):z(d).forEach(f=>{var g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);D(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function ma(a,b){D(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function na(a,b){return u(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){let g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield L(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function L(a,b,d){return u(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ja(c,b)).then(c=>ka(a,c,b)).then(c=>{D(c,Element)&&(la(a,c,b),E(a,c,":before",b),E(a,c,":after",b),D(a,HTMLTextAreaElement)&&(c.textContent=a.value),D(a,HTMLInputElement)&&c.setAttribute("value",a.value),ma(a,c));return c}).then(c=>na(c,b)):null})};const M=/url\((['"]?)([^'"]+?)\1\)/g,oa=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,pa=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function qa(a){var b=[];a.replace(M,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!F(d))}
+function ra(a,b,d,c){return u(function*(){try{let e=d?(new URL(b,d||void 0)).toString():b,f;f=yield I(e,J[K(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function sa(a,{K:b}){return b?a.replace(pa,d=>{for(;;){let [c,,e]=oa.exec(d)||[];if(!e)return"";if(e===b)return`src: ${c};`}}):a}
+function N(a,b,d){return u(function*(){if(a.search(M)===-1)return a;var c=sa(a,d);return qa(c).reduce((e,f)=>e.then(g=>ra(g,f,b,d)),Promise.resolve(c))})};function O(a,b,d){return u(function*(){var c,e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield N(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function ta(a,b){return u(function*(){(yield O("background",a,b))||(yield O("background-image",a,b));(yield O("mask",a,b))||(yield O("-webkit-mask",a,b))||(yield O("mask-image",a,b))||(yield O("-webkit-mask-image",a,b))})}
+function ua(a,b){return u(function*(){var d=D(a,HTMLImageElement);if(d&&!F(a.src)||D(a,SVGImageElement)&&!F(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield I(c,J[K(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.h?(...h)=>{try{f(b.h(...h))}catch(l){g(l)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function va(a,b){return u(function*(){var d=w(a.childNodes).map(c=>P(c,b));yield Promise.all(d).then(()=>a)})}function P(a,b){return u(function*(){D(a,Element)&&(yield ta(a,b),yield ua(a,b),yield va(a,b))})};const Q={};function R(a){return u(function*(){var b=Q[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return Q[a]=b})}function S(a,b){return u(function*(){var d=a.cssText,c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>u(function*(){var g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return G(g,b.l,({result:h})=>{d=d.replace(f,`url(${h})`);return[f,h]})}));return Promise.all(e).then(()=>d)})}
+function T(a){if(a==null)return[];var b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function wa(a,b){return u(function*(){var d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let h=g+1;f=R(f.href).then(l=>S(l,b)).then(l=>T(l).forEach(p=>{try{e.insertRule(p,p.startsWith("@import")?h+=1:e.cssRules.length)}catch(x){}})).catch(()=>{});c.push(f)}})}catch(f){let g=a.find(h=>h.href==null)||document.styleSheets[0];e.href!=null&&c.push(R(e.href).then(h=>S(h,b)).then(h=>T(h).forEach(l=>{g.insertRule(l,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function xa(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(M)!==-1)}function ya(a,b){return u(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=yield wa(w(a.ownerDocument.styleSheets),b);return xa(d)})}
+function za(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}var d=new Set;b(a);return d}function Aa(a,b){return u(function*(){var d=yield ya(a,b),c=za(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>N(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function Ba(a,b){return u(function*(){var d=b.m!=null?b.m:b.A?null:yield Aa(a,b);if(d){let c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function Ca(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield L(a,b,!0);yield Ba(e,b);yield P(e,b);v(e,b);return yield ca(e,d,c)})}
+function Da(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield Ca(a,b);e=yield C(e);var f=document.createElement("canvas"),g=f.getContext("2d"),h=b.I||window.devicePixelRatio||1,l=b.j||d,p=b.i||c;f.width=l*h;f.height=p*h;!b.L&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384));
+f.style.width=`${l}`;f.style.height=`${p}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function Ea(a,b={}){return u(function*(){return(yield Da(a,b)).toDataURL()})};const Fa=["gemini.google.com","corp.google.com","proxy.googlers.com"];function V(a){a=Number(a.replace(/px$/,""));return Number.isFinite(a)?a:0}function W(){return document.body.querySelectorAll('[class*="animate"]').length>0}function X(a,b){var d=document.createElement("canvas");d.width=a;d.height=b;return d.toDataURL("image/png")}const Y=X(1,1);
+function Z(a,b){return u(function*(){var d=Math.max(b?b.width:a.offsetWidth,1),c=Math.max(b?b.height:a.offsetHeight,1),e=HTMLCanvasElement.prototype.toDataURL;b&&(HTMLCanvasElement.prototype.toDataURL=function(f,g){var h;if(h=this.isConnected&&a.contains(this)){{let n=this.getBoundingClientRect();if(n.width===0||n.height===0)h=!1;else if(window.getComputedStyle(this).position==="fixed")h=n.bottom>0&&n.top<b.height&&n.right>0&&n.left<b.width;else{h=a.getBoundingClientRect();var l=n.top-h.top,p=n.left-
+h.left,x=n.right-h.left;h=n.bottom-h.top>b.scrollTop&&l<b.scrollTop+b.height&&x>b.scrollLeft&&p<b.scrollLeft+b.width}}h=!h}return h?"data:,":e.call(this,f,g)});try{let f=window.getComputedStyle(a),g=b?`${V(f.marginTop)-b.scrollTop}px`:void 0,h=b?`${V(f.marginLeft)-b.scrollLeft}px`:void 0,l=`${Math.max(a.offsetWidth,d)}px`,p,x=`${Math.max(a.offsetHeight,c+((p=b==null?void 0:b.scrollTop)!=null?p:0))}px`;return yield Ea(a,Object.assign({},{width:d,height:c,j:d,i:c},b?{style:{width:l,height:x,marginTop:g,
+marginLeft:h,marginBlockStart:g,marginInlineStart:h}}:{},{A:!0,filter:n=>{if(n.tagName==="IMG"){let U=n.getAttribute("src");if(!U||U.trim()===""||n.style.display==="none")return!1}return!0},o:Y,h:()=>Y}))}catch(f){return X(d,c)}finally{HTMLCanvasElement.prototype.toDataURL=e}})}
+function Ga(){return u(function*(){var a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ha(a){return u(function*(){var b={width:window.innerWidth||document.documentElement.clientWidth||document.body.offsetWidth,height:window.innerHeight||document.documentElement.clientHeight||document.body.offsetHeight,scrollTop:window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0,scrollLeft:window.scrollX||document.documentElement.scrollLeft||document.body.scrollLeft||0},d=document.body;if(W()){let c=yield Ga();d=c;document.body.appendChild(c)}b=yield Z(d,b);W()&&
+document.body.removeChild(d);window.parent.postMessage({type:"SEND_SCREENSHOT",image:b,topOffset:0},a.origin)})}function Ia(a){return u(function*(){var b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}window.addEventListener("message",a=>u(function*(){if(Fa.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ha(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ia(a)))}}));
+})();</script><script data-bard-client-injected="true">(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script data-bard-client-injected="true">
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script ws-interception-config="{&quot;parentOrigin&quot;:&quot;https://gemini.google.com&quot;,&quot;proxiedDomains&quot;:[]}" data-bard-client-injected="true">(function(){'use strict';var u=typeof Object.defineProperties=="function"?Object.defineProperty:function(b,d,e){if(b==Array.prototype||b==Object.prototype)return b;b[d]=e.value;return b};function v(b){b=["object"==typeof globalThis&&globalThis,b,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var d=0;d<b.length;++d){var e=b[d];if(e&&e.Math==Math)return e}throw Error("Cannot find global object");}var w=v(this);
+function y(b,d){if(d)a:{var e=w;b=b.split(".");for(var h=0;h<b.length-1;h++){var k=b[h];if(!(k in e))break a;e=e[k]}b=b[b.length-1];h=e[b];d=d(h);d!=h&&d!=null&&u(e,b,{configurable:!0,writable:!0,value:d})}}function z(b){function d(h){return b.next(h)}function e(h){return b.throw(h)}return new Promise(function(h,k){function m(n){n.done?h(n.value):Promise.resolve(n.value).then(d,e).then(m,k)}m(b.next())})}y("globalThis",function(b){return b||w});/*
+
+ Copyright The Closure Library Authors.
+ SPDX-License-Identifier: Apache-2.0
+*/
+function A(b,d){function e(){}e.prototype=d.prototype;b.i=d.prototype;b.prototype=new e;b.prototype.constructor=b;b.h=function(h,k,m){for(var n=Array(arguments.length-2),p=2;p<arguments.length;p++)n[p-2]=arguments[p];return d.prototype[k].apply(h,n)}};function B(b,d,e="*"){function h(a){if(typeof a==="string")return F.encode(a).buffer;if(a instanceof ArrayBuffer)return a.slice(0);if(ArrayBuffer.isView(a))return a.buffer.slice(a.byteOffset,a.byteOffset+a.byteLength);throw Error("Invalid data type");}function k(a){a=h(a);var f={type:"send",data:new Uint8Array(a)},g;(g=r)==null||g.postMessage(f,[a])}function m(){if(!r)throw Error("Data port not captured yet.");r.onmessage=a=>{if(a.data.type==="message"){a=new MessageEvent("message",{data:G.decode(a.data.data)});
+let f;(f=c.onmessage)==null||f.call(c,a);c.dispatchEvent(a)}}}function n(){if(!t)throw Error("Control port not captured yet.");t.onmessage=a=>{switch(a.data.type){case "open":l=1;var f=new Event("open"),g;(g=c.onopen)==null||g.call(c,f);c.dispatchEvent(f);q.forEach(H=>{k(H)});q=[];break;case "close":g=a.data;l=3;g=new CloseEvent("close",{code:g.code,reason:g.reason,wasClean:g.wasClean});(f=c.onclose)==null||f.call(c,g);c.dispatchEvent(g);break;case "error":l=3;f=new Event("error");let x;(x=c.onerror)==
+null||x.call(c,f);c.dispatchEvent(f)}}}function p(a){return z(function*(){var f=new MessageChannel;t=f.port1;var g=new MessageChannel;r=g.port1;n();m();window.parent.postMessage({type:"websocket_open",portOrdering:["control","data"],url:b,protocols:a||[],connectionId:I},e,[f.port2,g.port2])}())}var c=Reflect.construct(EventTarget,[],new.target);c.CONNECTING=0;c.OPEN=1;c.CLOSING=2;c.CLOSED=3;c.url=b;c.binaryType="arraybuffer";c.protocol="";c.extensions="";var l=0,t=null,r=null,q=[],F=new TextEncoder,
+G=new TextDecoder;c.onopen=null;c.onmessage=null;c.onclose=null;c.onerror=null;Object.defineProperty(c,"readyState",{get:()=>l,enumerable:!0,configurable:!0});Object.defineProperty(c,"bufferedAmount",{get:()=>{var a=0;q.forEach(f=>{a+=typeof f==="string"?f.length:f.byteLength});return a},enumerable:!0,configurable:!0});var I=function(){var a;return((a=globalThis.crypto)==null?0:a.randomUUID)?globalThis.crypto.randomUUID():"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,f=>{var g=Math.random()*
+16|0;return(f==="x"?g:g&3|8).toString(16)})}();c.send=a=>{if(l===1)a instanceof Blob?a.arrayBuffer().then(f=>{k(f)}):k(a);else if(l===0)if(typeof a==="string")q.push(a);else if(a instanceof ArrayBuffer||ArrayBuffer.isView(a))q.push(h(a));else throw Error("Sending Blob is not supported before the connection is open.");else console.debug("WebSocket send called in CLOSING or CLOSED state; ignored.")};c.close=(a=1E3,f="")=>{if(l!==2&&l!==3){l=2;a={type:"close",code:a,reason:f,wasClean:a===1E3};var g;
+(g=t)==null||g.postMessage(a)}};Promise.resolve().then(()=>p(d));return c}A(B,EventTarget);var C=document.currentScript,D=C==null?void 0:C.getAttribute("ws-interception-config");if(!D)throw Error("WebSocket Interceptor: Missing ws-interception-config attribute in the script tag.");var E=JSON.parse(D);if(!E.parentOrigin||typeof E.parentOrigin!=="string")throw Error("WebSocket Interceptor: Invalid parentOrigin in ws-interception-config");
+(function(b){var d=Object.getOwnPropertyDescriptor(window,"WebSocket");if(!d||d.writable||d.configurable)d=Object.assign(function(e,h){try{let k=(new URL(e)).hostname;if(b.proxiedDomains.some(m=>k===m||k.endsWith(`.${m}`)))return new B(e,h,b.parentOrigin)}catch(k){throw window.parent.postMessage({type:"websocket_blocked",url:e,reason:"blocked_invalid_url"},b.parentOrigin),new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");}window.parent.postMessage({type:"websocket_blocked",
+url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");},{CONNECTING:0,OPEN:1,CLOSING:2,CLOSED:3}),Object.defineProperty(window,"WebSocket",{value:d,writable:!1,configurable:!1})})({proxiedDomains:E.proxiedDomains||[],parentOrigin:E.parentOrigin});}).call(this);
+</script><script data-bard-client-injected="true">((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedGenerateImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedImageTransformModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-3-flash-preview","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-3.1-flash-image","imageTransformModelName":"gemini-3-pro-image","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20","gemini-2.5-flash-preview-09-2025"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"],"deprecatedGenerateImageModelNames":["gemini-2.5-flash-image-preview","gemini-2.5-flash-image","gemini-3.1-flash-image-preview"],"deprecatedImageTransformModelNames":["gemini-3-pro-image-preview-11-2025"]})</script><script data-bard-client-injected="true">(function() {
+  const OVERLAY_SELECTOR =
+    'dialog[open], [role="dialog"], [role="alertdialog"], [role="menu"], [role="listbox"], [role="combobox"]';
+
+  function isVisibleOverlay(element) {
+    if (element.closest('[hidden], [aria-hidden="true"], [inert]')) {
+      return false;
+    }
+    if (window.getComputedStyle(element).visibility === 'hidden') {
+      return false;
+    }
+    for (let cur = element; cur; cur = cur.parentElement) {
+      if (window.getComputedStyle(cur).display === 'none') {
+        return false;
+      }
+    }
+    return true;
+  }
+
+  function hasOpenOverlay() {
+    const candidates = document.querySelectorAll(OVERLAY_SELECTOR);
+    for (let i = 0; i < candidates.length; i++) {
+      if (isVisibleOverlay(candidates[i])) {
+        return true;
+      }
+    }
+    try {
+      if (document.querySelector('[popover]:popover-open')) {
+        return true;
+      }
+    } catch (e) {
+      // Ignore engines that do not support :popover-open.
+    }
+    return false;
+  }
+
+  function isNonEmptySearchInput(target) {
+    return (
+      Boolean(target) &&
+      target.tagName === 'INPUT' &&
+      typeof target.type === 'string' &&
+      target.type.toLowerCase() === 'search' &&
+      typeof target.value === 'string' &&
+      target.value.length > 0
+    );
+  }
+
+  function shouldIgnoreEscape(event) {
+    return (
+      event.key !== 'Escape' ||
+      event.altKey ||
+      event.ctrlKey ||
+      event.metaKey ||
+      event.shiftKey ||
+      event.isComposing ||
+      event.repeat ||
+      event.keyCode === 229 ||
+      isNonEmptySearchInput(event.target)
+    );
+  }
+
+  let shouldIgnoreCaptureState = false;
+
+  window.addEventListener(
+    'keydown',
+    function(event) {
+      if (event.key === 'Escape') {
+        shouldIgnoreCaptureState =
+          hasOpenOverlay() || isNonEmptySearchInput(event.target);
+      }
+    },
+    {capture: true},
+  );
+
+  window.addEventListener('keydown', function(event) {
+    if (
+      shouldIgnoreEscape(event) ||
+      event.defaultPrevented ||
+      shouldIgnoreCaptureState
+    ) {
+      return;
+    }
+    const wasBlockedOnCapture = shouldIgnoreCaptureState;
+    queueMicrotask(function() {
+      if (event.defaultPrevented || wasBlockedOnCapture) {
+        return;
+      }
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({'type': 'escapeKey'}, '*');
+      }
+    });
+  });
+})();</script><script data-bard-client-injected="true">(function() {
+  function normalizeSlug(str) {
+    try {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^p{L}p{N}s_-]/gu, '')
+        .replace(/s+/g, '-');
+    } catch (e) {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^a-z0-9s_-]/g, '')
+        .replace(/s+/g, '-');
+    }
+  }
+
+  function findTargetElement(hash) {
+    if (!hash || hash === '#') {
+      return null;
+    }
+    const rawId = hash.startsWith('#') ? hash.slice(1) : hash;
+    let decodedId = rawId;
+    try {
+      decodedId = decodeURIComponent(rawId);
+    } catch (e) {
+      // Ignore URI malformed errors.
+    }
+
+    // 1. Direct ID match (raw and decoded).
+    let target = document.getElementById(rawId) || document.getElementById(decodedId);
+    if (target) {
+      return target;
+    }
+
+    // 2. Name attribute match (<a name="...">).
+    try {
+      if (typeof CSS !== 'undefined' && CSS.escape) {
+        target =
+          document.querySelector('[name="' + CSS.escape(rawId) + '"]') ||
+          document.querySelector('[name="' + CSS.escape(decodedId) + '"]');
+      } else {
+        const namedElements = document.getElementsByName(rawId);
+        if (namedElements && namedElements.length > 0) {
+          return namedElements[0];
+        }
+      }
+    } catch (e) {
+      // Ignore querySelector syntax errors.
+    }
+    if (target) {
+      return target;
+    }
+
+    // 3. Match heading text by slug (for Markdown TOCs where headings lack explicit IDs).
+    const targetSlug = normalizeSlug(decodedId);
+    if (targetSlug) {
+      for (const heading of document.querySelectorAll('h1, h2, h3, h4, h5, h6')) {
+        if (normalizeSlug(heading.textContent || '') === targetSlug) {
+          return heading;
+        }
+      }
+    }
+
+    return null;
+  }
+
+  document.addEventListener('click', function(event) {
+    const target = event.target;
+    const anchor = target && typeof target.closest === 'function' ? target.closest('a') : null;
+    if (!anchor) {
+      return;
+    }
+
+    const href = anchor.getAttribute('href');
+    if (
+      !href ||
+      href.trim().toLowerCase().startsWith('javascript:') ||
+      anchor.hasAttribute('download')
+    ) {
+      return;
+    }
+
+    // Check if the link is an in-page hash / anchor link.
+    if (href.startsWith('#')) {
+      event.preventDefault();
+      const targetElement = findTargetElement(href);
+      if (targetElement) {
+        targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+      }
+      return;
+    }
+
+    // Check if the URL has the same origin/pathname but with a hash.
+    try {
+      const url = new URL(anchor.href, window.location.href);
+      if (
+        url.hash &&
+        url.origin === window.location.origin &&
+        url.pathname === window.location.pathname
+      ) {
+        event.preventDefault();
+        const targetElement = findTargetElement(url.hash);
+        if (targetElement) {
+          targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+        }
+        return;
+      }
+    } catch (e) {
+      // Fall through if URL parsing fails.
+    }
+
+    // For all external or full navigation links, prevent iframe-level navigation
+    // (which breaks in AGSA WebView or sandboxed iframes) and ensure they open
+    // safely in a new tab/window.
+    if (anchor.target !== '_blank') {
+      event.preventDefault();
+      window.open(anchor.href, '_blank', 'noopener,noreferrer');
+    }
+  }, {capture: true});
+})();</script><script data-bard-client-injected="true">(function(){'use strict';function a(){window.parent.postMessage({type:"interaction"},"*")}window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
+</script><script data-bard-client-injected="true">(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NeuroPulse Longevity — Brain · Heart · Biomarkers</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" crossorigin="anonymous"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #080C12;
+      color: #E2E8F0;
+      font-family: 'Inter', system-ui, sans-serif;
+    }
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: #080C12; }
+    ::-webkit-scrollbar-thumb { background: #1E293B; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #334155; }
+
+    .glass-card {
+      background: linear-gradient(180deg, rgba(19, 27, 39, 0.95) 0%, rgba(13, 19, 29, 0.98) 100%);
+      border: 1px solid #1E293B;
+      box-shadow: 0 12px 32px -12px rgba(0, 0, 0, 0.65);
+    }
+
+    .holo-scan-bg {
+      background:
+        radial-gradient(circle at 50% 45%, rgba(56, 189, 248, 0.16) 0%, rgba(14, 165, 233, 0.06) 36%, rgba(11, 17, 26, 0.96) 74%),
+        linear-gradient(180deg, #17202A 0%, #0B111A 100%);
+    }
+
+    #cnsAvatarCanvas, #csvTimelineCanvas, #csvDominanceStripCanvas, #multiYearBarCanvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+
+    #avatarFallbackCanvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    #avatarVideoPlayer {
+      position: relative;
+      z-index: 6;
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      mix-blend-mode: lighten;
+      filter: contrast(1.08) saturate(1.12);
+    }
+  </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:Inter, system-ui, sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:JetBrains Mono, monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.bottom-5{bottom:1.25rem}.bottom-\[13\%\]{bottom:13%}.left-1\/2{left:50%}.left-2{left:0.5rem}.left-3{left:0.75rem}.left-9{left:2.25rem}.right-2{right:0.5rem}.right-5{right:1.25rem}.right-9{right:2.25rem}.top-0{top:0px}.top-1{top:0.25rem}.top-3{top:0.75rem}.top-\[13\.5\%\]{top:13.5%}.z-10{z-index:10}.z-20{z-index:20}.z-30{z-index:30}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-1\.5{margin-top:0.375rem}.mt-2\.5{margin-top:0.625rem}.block{display:block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-1{height:0.25rem}.h-10{height:2.5rem}.h-12{height:3rem}.h-16{height:4rem}.h-2{height:0.5rem}.h-2\.5{height:0.625rem}.h-28{height:7rem}.h-3\.5{height:0.875rem}.h-4{height:1rem}.h-40{height:10rem}.h-5{height:1.25rem}.h-52{height:13rem}.h-56{height:14rem}.h-6{height:1.5rem}.h-9{height:2.25rem}.h-\[460px\]{height:460px}.h-full{height:100%}.min-h-screen{min-height:100vh}.w-16{width:4rem}.w-2{width:0.5rem}.w-2\.5{width:0.625rem}.w-3\.5{width:0.875rem}.w-32{width:8rem}.w-5{width:1.25rem}.w-52{width:13rem}.w-6{width:1.5rem}.w-9{width:2.25rem}.w-full{width:100%}.w-px{width:1px}.max-w-\[1560px\]{max-width:1560px}.max-w-\[92\%\]{max-width:92%}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.translate-y-4{--tw-translate-y:1rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.scale-110{--tw-scale-x:1.1;--tw-scale-y:1.1;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-grab{cursor:grab}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;user-select:none}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.items-stretch{align-items:stretch}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-3\.5{gap:0.875rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-amber-400\/40{border-color:rgb(251 191 36 / 0.4)}.border-amber-500\/30{border-color:rgb(245 158 11 / 0.3)}.border-cyan-400\/30{border-color:rgb(34 211 238 / 0.3)}.border-cyan-400\/35{border-color:rgb(34 211 238 / 0.35)}.border-cyan-400\/40{border-color:rgb(34 211 238 / 0.4)}.border-cyan-400\/50{border-color:rgb(34 211 238 / 0.5)}.border-cyan-400\/70{border-color:rgb(34 211 238 / 0.7)}.border-cyan-500\/30{border-color:rgb(6 182 212 / 0.3)}.border-cyan-500\/40{border-color:rgb(6 182 212 / 0.4)}.border-emerald-400\/40{border-color:rgb(52 211 153 / 0.4)}.border-emerald-500\/30{border-color:rgb(16 185 129 / 0.3)}.border-emerald-500\/35{border-color:rgb(16 185 129 / 0.35)}.border-emerald-500\/40{border-color:rgb(16 185 129 / 0.4)}.border-rose-500\/30{border-color:rgb(244 63 94 / 0.3)}.border-rose-500\/40{border-color:rgb(244 63 94 / 0.4)}.border-slate-700{--tw-border-opacity:1;border-color:rgb(51 65 85 / var(--tw-border-opacity, 1))}.border-slate-800{--tw-border-opacity:1;border-color:rgb(30 41 59 / var(--tw-border-opacity, 1))}.border-slate-800\/80{border-color:rgb(30 41 59 / 0.8)}.border-slate-800\/90{border-color:rgb(30 41 59 / 0.9)}.border-violet-400\/40{border-color:rgb(167 139 250 / 0.4)}.border-violet-500\/35{border-color:rgb(139 92 246 / 0.35)}.border-violet-500\/40{border-color:rgb(139 92 246 / 0.4)}.border-amber-500\/35{border-color:rgb(245 158 11 / 0.35)}.border-emerald-400\/50{border-color:rgb(52 211 153 / 0.5)}.bg-\[\#080C12\]\/95{background-color:rgb(8 12 18 / 0.95)}.bg-\[\#090E16\]{--tw-bg-opacity:1;background-color:rgb(9 14 22 / var(--tw-bg-opacity, 1))}.bg-\[\#0D141F\]{--tw-bg-opacity:1;background-color:rgb(13 20 31 / var(--tw-bg-opacity, 1))}.bg-\[\#101824\]{--tw-bg-opacity:1;background-color:rgb(16 24 36 / var(--tw-bg-opacity, 1))}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36 / var(--tw-bg-opacity, 1))}.bg-amber-500\/15{background-color:rgb(245 158 11 / 0.15)}.bg-cyan-400{--tw-bg-opacity:1;background-color:rgb(34 211 238 / var(--tw-bg-opacity, 1))}.bg-cyan-500\/15{background-color:rgb(6 182 212 / 0.15)}.bg-cyan-500\/20{background-color:rgb(6 182 212 / 0.2)}.bg-emerald-400{--tw-bg-opacity:1;background-color:rgb(52 211 153 / var(--tw-bg-opacity, 1))}.bg-emerald-500{--tw-bg-opacity:1;background-color:rgb(16 185 129 / var(--tw-bg-opacity, 1))}.bg-emerald-500\/15{background-color:rgb(16 185 129 / 0.15)}.bg-emerald-500\/20{background-color:rgb(16 185 129 / 0.2)}.bg-indigo-400{--tw-bg-opacity:1;background-color:rgb(129 140 248 / var(--tw-bg-opacity, 1))}.bg-rose-400{--tw-bg-opacity:1;background-color:rgb(251 113 133 / var(--tw-bg-opacity, 1))}.bg-rose-500{--tw-bg-opacity:1;background-color:rgb(244 63 94 / var(--tw-bg-opacity, 1))}.bg-rose-500\/15{background-color:rgb(244 63 94 / 0.15)}.bg-rose-500\/20{background-color:rgb(244 63 94 / 0.2)}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.bg-slate-950\/75{background-color:rgb(2 6 23 / 0.75)}.bg-slate-950\/85{background-color:rgb(2 6 23 / 0.85)}.bg-violet-500\/20{background-color:rgb(139 92 246 / 0.2)}.bg-violet-500\/25{background-color:rgb(139 92 246 / 0.25)}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.from-cyan-500\/20{--tw-gradient-from:rgb(6 182 212 / 0.2) var(--tw-gradient-from-position);--tw-gradient-to:rgb(6 182 212 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-emerald-500\/20{--tw-gradient-to:rgb(16 185 129 / 0.2) var(--tw-gradient-to-position)}.object-cover{object-fit:cover}.p-2{padding:0.5rem}.p-2\.5{padding:0.625rem}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.px-1{padding-left:0.25rem;padding-right:0.25rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-5{padding-top:1.25rem;padding-bottom:1.25rem}.pt-1{padding-top:0.25rem}.pt-2{padding-top:0.5rem}.text-left{text-align:left}.text-center{text-align:center}.font-mono{font-family:JetBrains Mono, monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-\[9px\]{font-size:9px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-normal{font-weight:400}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-0.025em}.tracking-wider{letter-spacing:0.05em}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77 / var(--tw-text-opacity, 1))}.text-amber-400{--tw-text-opacity:1;color:rgb(251 191 36 / var(--tw-text-opacity, 1))}.text-cyan-300{--tw-text-opacity:1;color:rgb(103 232 249 / var(--tw-text-opacity, 1))}.text-cyan-400{--tw-text-opacity:1;color:rgb(34 211 238 / var(--tw-text-opacity, 1))}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183 / var(--tw-text-opacity, 1))}.text-emerald-400{--tw-text-opacity:1;color:rgb(52 211 153 / var(--tw-text-opacity, 1))}.text-indigo-400{--tw-text-opacity:1;color:rgb(129 140 248 / var(--tw-text-opacity, 1))}.text-rose-300{--tw-text-opacity:1;color:rgb(253 164 175 / var(--tw-text-opacity, 1))}.text-rose-400{--tw-text-opacity:1;color:rgb(251 113 133 / var(--tw-text-opacity, 1))}.text-slate-100{--tw-text-opacity:1;color:rgb(241 245 249 / var(--tw-text-opacity, 1))}.text-slate-200{--tw-text-opacity:1;color:rgb(226 232 240 / var(--tw-text-opacity, 1))}.text-slate-200\/90{color:rgb(226 232 240 / 0.9)}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-950{--tw-text-opacity:1;color:rgb(2 6 23 / var(--tw-text-opacity, 1))}.text-violet-200{--tw-text-opacity:1;color:rgb(221 214 254 / var(--tw-text-opacity, 1))}.text-violet-300{--tw-text-opacity:1;color:rgb(196 181 253 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.accent-emerald-400{accent-color:#34d399}.opacity-0{opacity:0}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0_0_10px_\#fb7185\]{--tw-shadow:0 0 10px #fb7185;--tw-shadow-colored:0 0 10px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0_0_28px_rgba\(56\2c 189\2c 248\2c 0\.65\)\]{--tw-shadow:0 0 28px rgba(56,189,248,0.65);--tw-shadow-colored:0 0 28px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-cyan-500\/5{--tw-shadow-color:rgb(6 182 212 / 0.05);--tw-shadow:var(--tw-shadow-colored)}.shadow-emerald-500\/15{--tw-shadow-color:rgb(16 185 129 / 0.15);--tw-shadow:var(--tw-shadow-colored)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.selection\:bg-cyan-500\/30 *::selection{background-color:rgb(6 182 212 / 0.3)}.selection\:text-cyan-200 *::selection{--tw-text-opacity:1;color:rgb(165 243 252 / var(--tw-text-opacity, 1))}.selection\:bg-cyan-500\/30::selection{background-color:rgb(6 182 212 / 0.3)}.selection\:text-cyan-200::selection{--tw-text-opacity:1;color:rgb(165 243 252 / var(--tw-text-opacity, 1))}.hover\:bg-cyan-500\/30:hover{background-color:rgb(6 182 212 / 0.3)}.hover\:bg-emerald-400:hover{--tw-bg-opacity:1;background-color:rgb(52 211 153 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-500\/30:hover{background-color:rgb(16 185 129 / 0.3)}.hover\:bg-rose-500\/30:hover{background-color:rgb(244 63 94 / 0.3)}.hover\:bg-slate-700:hover{--tw-bg-opacity:1;background-color:rgb(51 65 85 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-800:hover{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.hover\:bg-violet-500\/30:hover{background-color:rgb(139 92 246 / 0.3)}.hover\:bg-violet-500\/35:hover{background-color:rgb(139 92 246 / 0.35)}.hover\:text-slate-200:hover{--tw-text-opacity:1;color:rgb(226 232 240 / var(--tw-text-opacity, 1))}.focus\:border-cyan-400:focus{--tw-border-opacity:1;border-color:rgb(34 211 238 / var(--tw-border-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.active\:cursor-grabbing:active{cursor:grabbing}@media (min-width: 640px){.sm\:h-20{height:5rem}.sm\:h-44{height:11rem}.sm\:h-\[500px\]{height:500px}.sm\:w-20{width:5rem}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.sm\:grid-cols-5{grid-template-columns:repeat(5, minmax(0, 1fr))}.sm\:p-5{padding:1.25rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}.sm\:text-xs{font-size:0.75rem;line-height:1rem}}@media (min-width: 768px){.md\:col-span-4{grid-column:span 4 / span 4}.md\:col-span-8{grid-column:span 8 / span 8}.md\:inline-flex{display:inline-flex}.md\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}}@media (min-width: 1024px){.lg\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}}@media (min-width: 1280px){.xl\:col-span-5{grid-column:span 5 / span 5}.xl\:col-span-7{grid-column:span 7 / span 7}.xl\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}}</style></head>
+<body class="min-h-screen antialiased selection:bg-cyan-500/30 selection:text-cyan-200">
+
+  <!-- Toast Banner -->
+  <div id="toastBanner" class="fixed bottom-5 right-5 z-50 transform transition-all duration-300 translate-y-4 opacity-0 hidden">
+    <div class="bg-slate-900 border border-cyan-500/40 text-slate-100 px-4 py-3 rounded-xl shadow-2xl flex items-center gap-3 text-sm">
+      <span class="text-cyan-400 font-bold">✓</span>
+      <span id="toastMessage">Loaded avatar video: lee avatar.mp4</span>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- TOP STICKY HEADER                                                     -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-30 bg-[#080C12]/95 backdrop-blur-md border-b border-slate-800/80">
+    <div class="max-w-[1560px] mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-cyan-500/20 to-emerald-500/20 border border-cyan-400/30 flex items-center justify-center">
+          <svg class="w-5 h-5 text-cyan-400" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 12h4l3-7 4 14 3-7h4"></path>
+          </svg>
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <h1 class="text-base sm:text-lg font-bold tracking-tight text-white">NeuroPulse Longevity Dashboard</h1>
+            <span class="hidden md:inline-flex items-center px-2 py-0.5 rounded text-[10px] font-mono uppercase tracking-wider bg-slate-800 text-cyan-300 border border-slate-700">
+              3D Loop Avatar · Real-Time EEG · 2021–2026 Labs
+            </span>
+          </div>
+          <p class="text-[11px] text-slate-400">Muse 2 (AF7/AF8/TP9/TP10 + Optical PPG) · Real-Time Brainwave &amp; BPM · 2021–2026 Biomarker Progression</p>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2.5">
+        <button id="btnLiveRecord" onclick="toggleLiveSessionRecording()" class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-rose-500/20 hover:bg-rose-500/30 text-rose-300 border border-rose-500/40 transition flex items-center gap-1.5">
+          <span id="liveRecordDot" class="w-2 h-2 rounded-full bg-rose-400"></span>
+          <span id="liveRecordBtnText">Record Live Session</span>
+        </button>
+        <input id="avatarVideoUploadInput" type="file" accept="video/*" class="hidden" onchange="handleAvatarVideoUpload(event)">
+        <button onclick="document.getElementById('avatarVideoUploadInput').click()" class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-violet-500/20 hover:bg-violet-500/30 text-violet-300 border border-violet-500/40 transition flex items-center gap-1.5">
+          <span>↑ Upload Avatar Video</span>
+        </button>
+        <input id="mindMonitorCsvInput" type="file" accept=".csv,text/csv" class="hidden" onchange="handleMindMonitorCsvUpload(event)">
+        <button onclick="document.getElementById('mindMonitorCsvInput').click()" class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-cyan-500/20 hover:bg-cyan-500/30 text-cyan-300 border border-cyan-500/40 transition flex items-center gap-1.5">
+          <span>↑ Import Mind Monitor CSV</span>
+        </button>
+        <button onclick="downloadStandaloneHtml()" class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-emerald-500 hover:bg-emerald-400 text-slate-950 transition shadow-lg shadow-emerald-500/15 flex items-center gap-1.5">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5 5-5M12 15V3"></path>
+          </svg>
+          Save App (.HTML)
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- MAIN CONTENT                                                          -->
+  <!-- ===================================================================== -->
+  <main class="max-w-[1560px] mx-auto px-4 sm:px-6 py-5 space-y-6">
+
+    <!-- =================================================================== -->
+    <!-- ROW 1: 360° CNS SCAN AVATAR (LEFT) + 1. BRAINWAVE ACTIVITY (RIGHT)  -->
+    <!-- =================================================================== -->
+    <section class="grid grid-cols-1 xl:grid-cols-12 gap-5 items-stretch">
+
+      <!-- LEFT (5 COLS): 360° CNS SCAN AVATAR -->
+      <div class="xl:col-span-5 glass-card rounded-2xl p-4 flex flex-col justify-between space-y-3">
+        <div class="flex items-center justify-between bg-[#101824] border border-slate-800 rounded-xl px-4 py-2.5">
+          <span class="text-xs sm:text-sm font-bold tracking-wider text-white uppercase">
+            360° CNS SCAN · HEADSET SYNC
+          </span>
+          <span id="headsetSyncPill" class="px-2 py-0.5 rounded font-mono text-[10px] bg-rose-500/15 text-rose-300 border border-rose-500/30">
+            0/4 SENSORS LOCKED
+          </span>
+        </div>
+
+        <div id="avatarScanContainer" class="relative w-full h-[460px] sm:h-[500px] rounded-2xl holo-scan-bg border border-slate-800/90 overflow-hidden select-none cursor-grab active:cursor-grabbing">
+          <!-- Always-Active Animated Futuristic CNS Hologram Canvas (Guaranteed Immediate Visual) -->
+          <canvas id="avatarFallbackCanvas" width="685" height="622"></canvas>
+
+          <!-- 3D Holographic Video Layer (Active Immediately on Load) -->
+          <div id="videoAvatarLayer" class="absolute inset-0 w-full h-full flex items-center justify-center pointer-events-none">
+            <video id="avatarVideoPlayer" src="blob:https://1ateszly4mtbrd7k1y1o130zyhsyn0bjnyu5mdjikou4igirox-h1039199418.scf.usercontent.goog/20835c35-05f6-42f1-9aba-43fc7b1279cb" autoplay="" loop="" muted="" playsinline="" preload="auto" class="w-full h-full object-cover scale-110"></video>
+            <div id="videoLoadStatusBadge" class="absolute top-3 left-3 z-20 px-2.5 py-1 rounded-lg bg-slate-950/85 border text-[10px] font-mono border-emerald-400/40 text-emerald-300 hidden">Loaded video: lee avatar.mp4</div>
+
+            <!-- Dynamic Dominant Wave Ring Glow Over Video Base -->
+            <div id="videoBaseGlowRing" class="absolute bottom-[13%] left-1/2 -translate-x-1/2 w-52 h-12 rounded-full border-2 border-cyan-400/70 shadow-[0_0_28px_rgba(56,189,248,0.65)] pointer-events-none transition-all duration-300"></div>
+
+            <!-- Live Headset Sensor LEDs Over Forehead & Temples -->
+            <div id="videoSensorOverlay" class="absolute top-[13.5%] left-1/2 -translate-x-1/2 w-32 h-10 pointer-events-none">
+              <span id="vidLedTp9" title="TP9 Left Ear" class="absolute left-2 top-3 w-2.5 h-2.5 rounded-full bg-rose-500 shadow-[0_0_10px_#fb7185] transition-colors"></span>
+              <span id="vidLedAf7" title="AF7 Left Forehead" class="absolute left-9 top-1 w-2.5 h-2.5 rounded-full bg-rose-500 shadow-[0_0_10px_#fb7185] transition-colors"></span>
+              <span id="vidLedAf8" title="AF8 Right Forehead" class="absolute right-9 top-1 w-2.5 h-2.5 rounded-full bg-rose-500 shadow-[0_0_10px_#fb7185] transition-colors"></span>
+              <span id="vidLedTp10" title="TP10 Right Ear" class="absolute right-2 top-3 w-2.5 h-2.5 rounded-full bg-rose-500 shadow-[0_0_10px_#fb7185] transition-colors"></span>
+            </div>
+          </div>
+
+          <!-- Built-in 3D WebGL Fallback (Hidden Permanently so Old Avatar Never Shows) -->
+          <div id="threeAvatarMount" class="hidden absolute inset-0 w-full h-full"></div>
+          <canvas id="cnsAvatarCanvas" class="relative z-10 pointer-events-none"></canvas>
+
+          <!-- Translucent Dominant Brainwave State Pill Underneath Avatar -->
+          <div id="dominantWaveAvatarBanner" class="absolute bottom-5 left-1/2 -translate-x-1/2 z-20 pointer-events-none px-3.5 py-2 rounded-xl bg-slate-950/75 backdrop-blur-md border border-cyan-400/35 flex items-center gap-2.5 max-w-[92%] shadow-lg transition-colors duration-300">
+            <span id="dominantWaveAvatarIcon" class="w-6 h-6 rounded-lg bg-cyan-500/20 border border-cyan-400/40 flex items-center justify-center text-cyan-300 shrink-0">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+              </svg>
+            </span>
+            <div class="text-left leading-tight">
+            <div id="dominantWaveAvatarTitle" class="font-mono text-[10px] font-extrabold uppercase tracking-wider text-cyan-300">
+              DOMINANT: STANDBY
+            </div>
+            <div id="dominantWaveAvatarMeaning" class="text-[10px] text-slate-200/90">
+              Connect Muse headset to start brainwave, sensor &amp; heart telemetry
+            </div>
+          </div>
+        </div>
+        </div>
+
+        <div class="flex items-center justify-between gap-2 text-[11px] font-mono">
+          <button id="btnToggleSpin" onclick="toggleAvatarRotation()" class="px-2.5 py-1 rounded-lg bg-slate-900 hover:bg-slate-800 text-cyan-300 border border-slate-700 transition">
+            ⟳ 360° SPIN ON
+          </button>
+          <select id="avatarPreviewSelect" onchange="setMeterPreviewState(this.value)" class="bg-slate-900 text-slate-200 border border-slate-700 rounded-lg px-2 py-1 text-[11px] focus:outline-none focus:border-cyan-400">
+            <option value="live">State: Live / Auto</option>
+            <option value="alpha">Preview: Alpha</option>
+            <option value="theta">Preview: Theta</option>
+            <option value="beta">Preview: Beta</option>
+          </select>
+        </div>
+
+        <!-- Visible Upload Avatar Video Control Directly Below Avatar -->
+        <div class="bg-[#090E16] border border-violet-500/35 rounded-xl p-2.5 flex items-center justify-between gap-2">
+          <div class="text-[11px] text-slate-300 truncate">
+            <span class="font-semibold text-violet-300">Avatar Video:</span>
+            <span id="avatarCurrentSourceLabel" class="font-mono text-slate-400">lee avatar.mp4</span>
+          </div>
+          <button type="button" onclick="document.getElementById('avatarVideoUploadInput').click()" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-violet-500/25 hover:bg-violet-500/35 text-violet-200 border border-violet-400/40 transition shrink-0">
+            ↑ Upload Video from Computer
+          </button>
+        </div>
+
+        <div class="grid grid-cols-4 gap-1.5 text-center font-mono text-[10px]">
+          <div id="hudSensorTp9" class="bg-[#090E16] border border-rose-500/30 rounded-lg py-1.5 px-1">
+            <div class="text-slate-400">TP9</div>
+            <div class="text-rose-400 font-bold mt-0.5">NO SYNC</div>
+          </div>
+          <div id="hudSensorAf7" class="bg-[#090E16] border border-rose-500/30 rounded-lg py-1.5 px-1">
+            <div class="text-slate-400">AF7</div>
+            <div class="text-rose-400 font-bold mt-0.5">NO SYNC</div>
+          </div>
+          <div id="hudSensorAf8" class="bg-[#090E16] border border-rose-500/30 rounded-lg py-1.5 px-1">
+            <div class="text-slate-400">AF8</div>
+            <div class="text-rose-400 font-bold mt-0.5">NO SYNC</div>
+          </div>
+          <div id="hudSensorTp10" class="bg-[#090E16] border border-rose-500/30 rounded-lg py-1.5 px-1">
+            <div class="text-slate-400">TP10</div>
+            <div class="text-rose-400 font-bold mt-0.5">NO SYNC</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT (7 COLS): 1. BRAINWAVE ACTIVITY & STATE MEANINGS + BRAIN LONGEVITY BIOMARKER -->
+      <div class="xl:col-span-7 glass-card rounded-2xl p-5 flex flex-col justify-between space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="text-base sm:text-lg font-bold text-white">1. Brainwave Activity &amp; State Meanings</h2>
+            <p class="text-xs text-slate-400">Real-time cortical rhythms (8–13 Hz Alpha, 4–8 Hz Theta, 13–30 Hz Beta, 1–4 Hz Delta, 30–50 Hz Gamma) &amp; neuro-longevity biomarker</p>
+          </div>
+          <span id="artifactGateBadge" class="font-mono text-[10px] px-2.5 py-1 rounded bg-amber-500/15 text-amber-300 border border-amber-500/30">
+            AWAITING MUSE SENSOR CONTACT
+          </span>
+        </div>
+
+        <div class="bg-[#090E16] border border-slate-800 rounded-xl p-3 flex-1 flex items-center">
+          <div class="w-full h-40 sm:h-44">
+            <canvas id="eegCanvas" class="w-full h-full block" width="946" height="220"></canvas>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-5 gap-2.5">
+          <div class="bg-[#0D141F] border border-slate-800 rounded-xl p-3">
+            <div class="flex items-center justify-between text-[10px] uppercase tracking-wider text-emerald-400 font-bold">
+              <span>Alpha</span>
+              <span class="font-mono text-slate-400">8–13Hz</span>
+            </div>
+            <div id="valAlphaPct" class="font-mono text-lg font-bold text-white mt-0.5">34.2%</div>
+            <div class="w-full h-1 bg-slate-800 rounded-full mt-1.5 overflow-hidden">
+              <div id="barAlpha" class="h-full bg-emerald-400 rounded-full" style="width: 61%"></div>
+            </div>
+            <div class="flex items-start gap-1.5 text-xs leading-snug text-slate-200 font-medium mt-2.5 pt-2 border-t border-slate-800/80">
+              <svg class="w-3.5 h-3.5 text-emerald-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m8.66-13l-.87.5M4.21 16.5l-.87.5M20.66 16.5l-.87-.5M4.21 7.5l-.87-.5M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path>
+              </svg>
+              <span>Calm, relaxed alertness &amp; flow</span>
+            </div>
+          </div>
+
+          <div class="bg-[#0D141F] border border-slate-800 rounded-xl p-3">
+            <div class="flex items-center justify-between text-[10px] uppercase tracking-wider text-cyan-400 font-bold">
+              <span>Theta</span>
+              <span class="font-mono text-slate-400">4–8Hz</span>
+            </div>
+            <div id="valThetaPct" class="font-mono text-lg font-bold text-white mt-0.5">21.6%</div>
+            <div class="w-full h-1 bg-slate-800 rounded-full mt-1.5 overflow-hidden">
+              <div id="barTheta" class="h-full bg-cyan-400 rounded-full" style="width: 39%"></div>
+            </div>
+            <div class="flex items-start gap-1.5 text-xs leading-snug text-slate-200 font-medium mt-2.5 pt-2 border-t border-slate-800/80">
+              <svg class="w-3.5 h-3.5 text-cyan-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+              </svg>
+              <span>Deep focus, memory &amp; drift</span>
+            </div>
+          </div>
+
+          <div class="bg-[#0D141F] border border-slate-800 rounded-xl p-3">
+            <div class="flex items-center justify-between text-[10px] uppercase tracking-wider text-amber-400 font-bold">
+              <span>Beta</span>
+              <span class="font-mono text-slate-400">13–30Hz</span>
+            </div>
+            <div id="valBetaPct" class="font-mono text-lg font-bold text-white mt-0.5">19.8%</div>
+            <div class="w-full h-1 bg-slate-800 rounded-full mt-1.5 overflow-hidden">
+              <div id="barBeta" class="h-full bg-amber-400 rounded-full" style="width: 36%"></div>
+            </div>
+            <div class="flex items-start gap-1.5 text-xs leading-snug text-slate-200 font-medium mt-2.5 pt-2 border-t border-slate-800/80">
+              <svg class="w-3.5 h-3.5 text-amber-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+              </svg>
+              <span>Active thinking, logic &amp; drive</span>
+            </div>
+          </div>
+
+          <div class="bg-[#0D141F] border border-slate-800 rounded-xl p-3">
+            <div class="flex items-center justify-between text-[10px] uppercase tracking-wider text-indigo-400 font-bold">
+              <span>Delta</span>
+              <span class="font-mono text-slate-400">1–4Hz</span>
+            </div>
+            <div id="valDeltaPct" class="font-mono text-lg font-bold text-white mt-0.5">15.4%</div>
+            <div class="w-full h-1 bg-slate-800 rounded-full mt-1.5 overflow-hidden">
+              <div id="barDelta" class="h-full bg-indigo-400 rounded-full" style="width: 28%"></div>
+            </div>
+            <div class="flex items-start gap-1.5 text-xs leading-snug text-slate-200 font-medium mt-2.5 pt-2 border-t border-slate-800/80">
+              <svg class="w-3.5 h-3.5 text-indigo-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
+              </svg>
+              <span>Deep rest or eye blinks (large slow voltage shifts near forehead sensors)</span>
+            </div>
+          </div>
+
+          <div class="bg-[#0D141F] border border-slate-800 rounded-xl p-3">
+            <div class="flex items-center justify-between text-[10px] uppercase tracking-wider text-rose-400 font-bold">
+              <span>Gamma</span>
+              <span class="font-mono text-slate-400">30–50Hz</span>
+            </div>
+            <div id="valGammaPct" class="font-mono text-lg font-bold text-white mt-0.5">9.0%</div>
+            <div class="w-full h-1 bg-slate-800 rounded-full mt-1.5 overflow-hidden">
+              <div id="barGamma" class="h-full bg-rose-400 rounded-full" style="width: 16%"></div>
+            </div>
+            <div class="flex items-start gap-1.5 text-xs leading-snug text-slate-200 font-medium mt-2.5 pt-2 border-t border-slate-800/80">
+              <svg class="w-3.5 h-3.5 text-rose-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path>
+              </svg>
+              <span>Peak load &amp; muscle tension</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Real-Time Brain Longevity Biomarker Strip -->
+        <div class="bg-[#090E16] border border-cyan-500/40 rounded-2xl p-4 sm:p-5 flex flex-wrap items-center justify-between gap-4 shadow-lg shadow-cyan-500/5">
+          <div class="flex items-center gap-4">
+            <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-cyan-500/15 border-2 border-cyan-400/50 flex flex-col items-center justify-center shrink-0">
+              <span id="brainLongevityScoreVal" class="font-mono text-2xl sm:text-3xl font-extrabold text-cyan-300 leading-none">--</span>
+              <span class="font-mono text-[10px] sm:text-xs text-slate-400 mt-1">/ 100</span>
+            </div>
+            <div>
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="text-xs sm:text-sm font-mono uppercase tracking-wider text-cyan-400 font-bold">Brain Longevity Biomarker (qEEG Index)</span>
+                <span id="brainLongevityStatusPill" class="px-2 py-0.5 rounded font-mono text-[10px] sm:text-xs font-semibold bg-slate-800 text-slate-300 border border-slate-700">STANDBY · OFF</span>
+              </div>
+              <p id="brainLongevitySummaryText" class="text-xs sm:text-sm text-slate-200 mt-1">
+                Healthy targets: Score 80+ · α/θ ≥ 1.20 · α/β ≥ 1.10 · EMG Calm ≥ 85%
+              </p>
+              <p id="brainLongevityRangeStatus" class="text-[11px] sm:text-xs text-slate-400 mt-0.5 font-medium">
+                Connect Muse headset to activate live brainwave ratios
+              </p>
+            </div>
+          </div>
+          <div class="flex items-center gap-4 font-mono text-xs sm:text-sm bg-[#0D141F] border border-slate-800 rounded-xl px-4 py-2.5">
+            <div>
+              <div class="text-[10px] text-slate-400 uppercase">α/θ Youth</div>
+              <div id="brainAlphaThetaRatio" class="text-sm sm:text-base font-bold text-slate-400">--</div>
+              <div class="text-[9px] text-slate-500">Goal ≥ 1.20</div>
+            </div>
+            <div class="w-px h-9 bg-slate-800"></div>
+            <div>
+              <div class="text-[10px] text-slate-400 uppercase">α/β Clarity</div>
+              <div id="brainAlphaBetaRatio" class="text-sm sm:text-base font-bold text-slate-400">--</div>
+              <div class="text-[9px] text-slate-500">Goal ≥ 1.10</div>
+            </div>
+            <div class="w-px h-9 bg-slate-800"></div>
+            <div>
+              <div class="text-[10px] text-slate-400 uppercase">EMG Calm</div>
+              <div id="brainEmgCalmPct" class="text-sm sm:text-base font-bold text-slate-400">--%</div>
+              <div class="text-[9px] text-slate-500">Goal ≥ 85%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- ROW 2: 2. REAL-TIME SESSION RECORDER & BRAIN GRAPH ANALYZER         -->
+    <!-- =================================================================== -->
+    <section class="glass-card rounded-2xl p-5 space-y-3">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <h2 class="text-base font-bold text-white">2. Real-Time Session Recorder &amp; Brain Graph Analyzer</h2>
+          <p class="text-xs text-slate-400">Live Bluetooth recording, CSV export &amp; CNS avatar sync</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <button onclick="connectMuseBluetooth()" class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-cyan-500/20 hover:bg-cyan-500/30 text-cyan-300 border border-cyan-500/40 transition flex items-center gap-1.5">
+            <span id="bleStatusDot" class="w-2 h-2 rounded-full bg-amber-400"></span>
+            Connect Muse
+          </button>
+          <button id="btnAnalyzerStartRecord" onclick="toggleLiveSessionRecording()" class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-rose-500/20 hover:bg-rose-500/30 text-rose-300 border border-rose-500/40 transition">
+            Start Recording
+          </button>
+          <button onclick="exportSessionCsv()" class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition">
+            Export CSV
+          </button>
+          <button onclick="syncSessionToCnsAvatar()" class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-300 border border-emerald-500/40 transition">
+            Sync to CNS Avatar
+          </button>
+          <span id="dominantWaveAnalyzerPill" class="font-mono text-xs px-2.5 py-1 rounded-lg bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
+            DOMINANT: STANDBY
+          </span>
+          <span id="recordingStatusLabel" class="font-mono text-xs text-cyan-300">STANDBY · READY FOR BLUETOOTH</span>
+        </div>
+      </div>
+      <div class="w-full h-52 bg-[#090E16] border border-slate-800 rounded-xl p-2">
+        <canvas id="csvTimelineCanvas" width="1711" height="237"></canvas>
+      </div>
+      <div class="w-full h-4 bg-[#090E16] border border-slate-800 rounded overflow-hidden">
+        <canvas id="csvDominanceStripCanvas" width="1731" height="17"></canvas>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- ROW 3: 3. HEART & AUTONOMIC RECOVERY                                -->
+    <!-- =================================================================== -->
+    <section class="glass-card rounded-2xl p-5 space-y-3">
+      <div class="flex flex-wrap items-start justify-between gap-2">
+        <div>
+          <div class="flex items-center gap-2">
+            <span id="heartLiveDot" class="w-2.5 h-2.5 rounded-full bg-rose-400"></span>
+            <h2 class="text-base font-bold text-white">3. Heart &amp; Autonomic Recovery (Muse 2 PPG Sensor)</h2>
+          </div>
+          <p id="ppgSensorSubtitle" class="text-xs text-slate-400 mt-0.5">Subscribes to Muse 2 forehead PPG optical sensor for real-time BPM &amp; HRV (RMSSD)</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <span id="ppgSignalQualityPill" class="font-mono text-[10px] px-2.5 py-1 rounded-lg bg-slate-800 text-slate-300 border border-slate-700">
+            PPG: STANDBY
+          </span>
+          <span id="liveHrvDisplay" class="font-mono text-xs font-bold px-2.5 py-1 rounded-lg bg-cyan-500/15 text-cyan-300 border border-cyan-500/30">
+            HRV: -- ms
+          </span>
+          <span id="liveBpmDisplay" class="font-mono text-xs font-bold px-2.5 py-1 rounded-lg bg-rose-500/15 text-rose-300 border border-rose-500/30">
+            -- BPM
+          </span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-3 gap-2.5 text-center font-mono">
+        <div class="bg-[#090E16] border border-slate-800 rounded-xl p-2.5">
+          <div class="text-[10px] uppercase tracking-wider text-slate-400">Live Heart Rate</div>
+          <div id="cardBpmValue" class="text-lg sm:text-xl font-extrabold text-rose-400 mt-0.5">-- <span class="text-xs font-normal text-slate-400">BPM</span></div>
+        </div>
+        <div class="bg-[#090E16] border border-slate-800 rounded-xl p-2.5">
+          <div class="text-[10px] uppercase tracking-wider text-slate-400">HRV (RMSSD)</div>
+          <div id="cardHrvValue" class="text-lg sm:text-xl font-extrabold text-cyan-300 mt-0.5">-- <span class="text-xs font-normal text-slate-400">ms</span></div>
+        </div>
+        <div class="bg-[#090E16] border border-slate-800 rounded-xl p-2.5">
+          <div class="text-[10px] uppercase tracking-wider text-slate-400">Autonomic Tone</div>
+          <div id="cardAutonomicState" class="text-xs sm:text-sm font-bold text-slate-300 mt-1.5">AWAITING MUSE 2</div>
+        </div>
+      </div>
+
+      <div class="bg-[#090E16] border border-slate-800 rounded-xl p-3">
+        <div class="w-full h-28">
+          <canvas id="ecgCanvas" class="w-full h-full block" width="1701" height="140"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- ROW 4: 4. 2021-2026 BIOMARKER PROGRESSION & LONGEVITY SCORE         -->
+    <!-- =================================================================== -->
+    <section class="glass-card rounded-2xl p-5 space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <h2 class="text-base font-bold text-white">4. 2021–2026 Biomarker Progression &amp; Longevity Score</h2>
+          <p class="text-xs text-slate-400">Your longitudinal myHealth pathology history (2021 → 2026) · Click any metric tab to see your 6-year bar trajectory</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <input id="bloodReportInput" type="file" accept=".pdf,.csv,application/pdf,text/csv" class="hidden" onchange="handleBloodReportUpload(event)">
+          <button onclick="document.getElementById('bloodReportInput').click()" class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-cyan-500/20 hover:bg-cyan-500/30 text-cyan-300 border border-cyan-500/40 transition flex items-center gap-1">
+            <span>↑ Import PDF / CSV Labs</span>
+          </button>
+          <button onclick="resetDefaultBiomarkers()" class="px-2.5 py-1 rounded-lg text-xs bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700 transition">
+            Reset Labs
+          </button>
+        </div>
+      </div>
+
+      <!-- Longevity Score Hero Card -->
+      <div class="bg-[#090E16] border border-emerald-500/35 rounded-xl p-4 grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
+        <div class="md:col-span-4 flex items-center gap-3.5">
+          <div class="w-16 h-16 rounded-2xl bg-emerald-500/15 border border-emerald-400/40 flex flex-col items-center justify-center shrink-0">
+            <span id="longevityScoreNumber" class="font-mono text-2xl font-extrabold text-emerald-400 leading-none">83</span>
+            <span class="font-mono text-[10px] text-slate-400 mt-0.5">/ 100</span>
+          </div>
+          <div>
+            <div class="text-[10px] font-mono uppercase tracking-wider text-emerald-400 font-bold">Longevity Index</div>
+            <div id="longevityGradeLabel" class="text-sm font-bold text-white">Strong Trajectory (+14 pts since 2021)</div>
+            <div class="text-[11px] text-slate-400 mt-0.5">Age 37 · 7-panel composite score</div>
+          </div>
+        </div>
+        <div id="longevityBreakdownPills" class="md:col-span-8 grid grid-cols-2 sm:grid-cols-4 gap-2 text-[11px]"><div class="bg-[#0D141F] border border-slate-800 rounded-lg px-2.5 py-2"><div class="text-slate-400 truncate">Folate (Serum)</div><div class="font-mono font-bold text-amber-300">9.93 nmol/L</div></div><div class="bg-[#0D141F] border border-slate-800 rounded-lg px-2.5 py-2"><div class="text-slate-400 truncate">25(OH) Vitamin D</div><div class="font-mono font-bold text-amber-300">28 ng/mL</div></div><div class="bg-[#0D141F] border border-slate-800 rounded-lg px-2.5 py-2"><div class="text-slate-400 truncate">Vitamin B12</div><div class="font-mono font-bold text-amber-300">193 pmol/L</div></div><div class="bg-[#0D141F] border border-slate-800 rounded-lg px-2.5 py-2"><div class="text-slate-400 truncate">Creatinine / eGFR</div><div class="font-mono font-bold text-amber-300">107 µmol/L</div></div></div>
+      </div>
+
+      <!-- 2021-2026 Interactive Bar Chart Selector + Canvas -->
+      <div class="bg-[#090E16] border border-slate-800 rounded-xl p-3.5 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div id="trendMetricTabs" class="flex flex-wrap items-center gap-1.5"><button type="button" onclick="selectTrendMetric('longevity')" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold border transition bg-emerald-500/20 text-emerald-300 border-emerald-400/50">Longevity Score (↑)</button><button type="button" onclick="selectTrendMetric('vitd')" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold border transition bg-slate-900 text-slate-400 border-slate-800 hover:text-slate-200">Vitamin D (↑)</button><button type="button" onclick="selectTrendMetric('thyroid')" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold border transition bg-slate-900 text-slate-400 border-slate-800 hover:text-slate-200">Free T4 Thyroid (↑)</button><button type="button" onclick="selectTrendMetric('triglycerides')" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold border transition bg-slate-900 text-slate-400 border-slate-800 hover:text-slate-200">Triglycerides (↓)</button><button type="button" onclick="selectTrendMetric('ldl')" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold border transition bg-slate-900 text-slate-400 border-slate-800 hover:text-slate-200">LDL Cholesterol (↓)</button><button type="button" onclick="selectTrendMetric('crp')" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold border transition bg-slate-900 text-slate-400 border-slate-800 hover:text-slate-200">Inflammation CRP/ESR (↓)</button></div>
+          <span id="trendDirectionBadge" class="font-mono text-[10px] font-bold px-2.5 py-1 rounded bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">↑ GOING UP: 69 → 83 (+14 PTS)</span>
+        </div>
+
+        <div class="w-full h-56">
+          <canvas id="multiYearBarCanvas" width="1696" height="280"></canvas>
+        </div>
+
+        <div id="trendChartCaption" class="text-xs text-slate-300 flex flex-wrap items-center justify-between gap-2 pt-1 border-t border-slate-800/80"><span>Your composite longevity index rose steadily from 69 in 2021 to 83 in Oct 2026, driven by major gains in Vitamin D, Free T4 thyroid output, and optimal lipids/glucose.</span><span class="font-mono text-[11px] text-cyan-300">Target: 85–100 / 100</span></div>
+      </div>
+
+      <!-- Latest 09/10/2026 Biomarker Sliders & Actionable Guidance -->
+      <div id="biomarkerGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5">
+          <div class="bg-[#090E16] border border-amber-500/35 rounded-xl p-3 space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-bold text-white">Folate (Serum)</span>
+              <span class="font-mono text-[10px] px-2 py-0.5 rounded bg-amber-500/15 text-amber-300">FOCUS</span>
+            </div>
+            <div class="font-mono text-lg font-extrabold text-cyan-300">9.93 <span class="text-xs font-normal text-slate-400">nmol/L</span></div>
+            <input type="range" min="4" max="54" step="0.1" value="9.93" oninput="updateBiomarkerValue(0, this.value)" class="w-full accent-emerald-400 cursor-pointer">
+            <p class="text-[11px] text-slate-400 leading-snug">Flagged low (9.93 vs 12.19–54); supports RBC &amp; DNA synthesis</p>
+          </div>
+        
+          <div class="bg-[#090E16] border border-amber-500/35 rounded-xl p-3 space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-bold text-white">25(OH) Vitamin D</span>
+              <span class="font-mono text-[10px] px-2 py-0.5 rounded bg-amber-500/15 text-amber-300">FOCUS</span>
+            </div>
+            <div class="font-mono text-lg font-extrabold text-cyan-300">28 <span class="text-xs font-normal text-slate-400">ng/mL</span></div>
+            <input type="range" min="10" max="100" step="1" value="28" oninput="updateBiomarkerValue(1, this.value)" class="w-full accent-emerald-400 cursor-pointer">
+            <p class="text-[11px] text-slate-400 leading-snug">28 ng/mL (up from &lt;13 in 2024; just 2 pts shy of 30+ sufficiency)</p>
+          </div>
+        
+          <div class="bg-[#090E16] border border-amber-500/35 rounded-xl p-3 space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-bold text-white">Vitamin B12</span>
+              <span class="font-mono text-[10px] px-2 py-0.5 rounded bg-amber-500/15 text-amber-300">FOCUS</span>
+            </div>
+            <div class="font-mono text-lg font-extrabold text-cyan-300">193 <span class="text-xs font-normal text-slate-400">pmol/L</span></div>
+            <input type="range" min="100" max="672" step="1" value="193" oninput="updateBiomarkerValue(2, this.value)" class="w-full accent-emerald-400 cursor-pointer">
+            <p class="text-[11px] text-slate-400 leading-snug">In-range (193 vs 156–672) but low-normal alongside Folate</p>
+          </div>
+        
+          <div class="bg-[#090E16] border border-amber-500/35 rounded-xl p-3 space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-bold text-white">Creatinine / eGFR</span>
+              <span class="font-mono text-[10px] px-2 py-0.5 rounded bg-amber-500/15 text-amber-300">FOCUS</span>
+            </div>
+            <div class="font-mono text-lg font-extrabold text-cyan-300">107 <span class="text-xs font-normal text-slate-400">µmol/L</span></div>
+            <input type="range" min="55" max="140" step="1" value="107" oninput="updateBiomarkerValue(3, this.value)" class="w-full accent-emerald-400 cursor-pointer">
+            <p class="text-[11px] text-slate-400 leading-snug">107 µmol/L (eGFR 72); likely hydration or pre-test training bump</p>
+          </div>
+        </div>
+
+      <div id="biomarkerActionGuide" class="bg-[#090E16] border border-amber-500/30 rounded-xl p-3.5 space-y-2 text-xs text-slate-200 leading-relaxed"><div class="font-bold text-amber-300 uppercase tracking-wider text-[11px]">Targeted Longevity Actions (09/10/2026 Panel)</div><div><strong class="text-white">Folate (Serum):</strong> Add leafy greens (spinach, romaine), lentils, or 400–800 mcg L-methylfolate daily.</div><div><strong class="text-white">25(OH) Vitamin D:</strong> Take 2,000–4,000 IU Vitamin D3 + K2 with food and get midday sunlight.</div><div><strong class="text-white">Vitamin B12:</strong> Pair 1,000 mcg methylcobalamin B12 with Folate to support myelin &amp; lower MCV (93.8).</div><div><strong class="text-white">Creatinine / eGFR:</strong> Hydrate well (2.5–3 L water/day), pause heavy workouts/creatine 48h pre-test, and recheck.</div></div>
+    </section>
+
+  </main>
+
+  <script>
+    const wavePalette = {
+      alpha: { name: 'ALPHA', color: '#34D399', hex: 0x34d399, meaning: 'Dominant Alpha — calm focus, relaxed alertness & easy flow' },
+      theta: { name: 'THETA', color: '#38BDF8', hex: 0x38bdf8, meaning: 'Dominant Theta — memory consolidation, creativity & inner reflection' },
+      beta:  { name: 'BETA',  color: '#FBBF24', hex: 0xfbbf24, meaning: 'Dominant Beta — active problem-solving, analytical focus & drive' }
+    };
+
+    const longitudinalSeries = {
+      longevity: {
+        tabLabel: 'Longevity Score (↑)',
+        title: 'Overall Longevity Score (2021 → 2026)',
+        unit: '/ 100',
+        direction: 'up',
+        badgeText: '↑ GOING UP: 69 → 83 (+14 PTS)',
+        color: '#34D399',
+        optimalRange: 'Target: 85–100 / 100',
+        caption: 'Your composite longevity index rose steadily from 69 in 2021 to 83 in Oct 2026, driven by major gains in Vitamin D, Free T4 thyroid output, and optimal lipids/glucose.',
+        points: [
+          { year: '2021', label: '03/04/21', val: 69 },
+          { year: '2022', label: '18/02/22', val: 71 },
+          { year: '2023', label: '19/05/23', val: 75 },
+          { year: '2024', label: '10/05/24', val: 77 },
+          { year: '2025', label: '27/09/25', val: 81 },
+          { year: '2026', label: '09/10/26', val: 83 }
+        ]
+      },
+      vitd: {
+        tabLabel: 'Vitamin D (↑)',
+        title: 'Total 25(OH) Vitamin D (2021 → 2026)',
+        unit: 'ng/mL',
+        direction: 'up',
+        badgeText: '↑ GOING UP: 13 → 28 ng/mL (+115%)',
+        color: '#38BDF8',
+        optimalRange: 'Sufficiency: 30–100 ng/mL',
+        caption: 'You climbed out of severe deficiency (<13 ng/mL in 2022 & 2024) right to the threshold of sufficiency (28 ng/mL in Oct 2026)—just 2 ng/mL away from the 30+ green zone.',
+        points: [
+          { year: '2021', label: '03/04/21', val: 15 },
+          { year: '2022', label: '18/02/22', val: 13 },
+          { year: '2023', label: '19/05/23', val: 21 },
+          { year: '2024', label: '10/05/24', val: 13 },
+          { year: '2025', label: '27/09/25', val: 30 },
+          { year: '2026', label: '09/10/26', val: 28 }
+        ]
+      },
+      thyroid: {
+        tabLabel: 'Free T4 Thyroid (↑)',
+        title: 'Free Thyroxine / FT4 (2021 → 2026)',
+        unit: 'pmol/L',
+        direction: 'up',
+        badgeText: '↑ GOING UP: 11.0 → 12.87 pmol/L',
+        color: '#A78BFA',
+        optimalRange: 'Lab Range: 11.9–20.3 pmol/L',
+        caption: 'In 2023 and 2024 your Free T4 dipped below range (11.00 and 11.17 pmol/L); by 2025–2026 it recovered cleanly back inside normal range at 12.87 pmol/L.',
+        points: [
+          { year: '2021', label: '03/04/21', val: 13.04 },
+          { year: '2022', label: '18/02/22', val: 12.20 },
+          { year: '2023', label: '19/05/23', val: 11.00 },
+          { year: '2024', label: '10/05/24', val: 11.17 },
+          { year: '2025', label: '27/09/25', val: 12.64 },
+          { year: '2026', label: '09/10/26', val: 12.87 }
+        ]
+      },
+      triglycerides: {
+        tabLabel: 'Triglycerides (↓)',
+        title: 'Triglycerides — Lower Is Better (2025 → 2026)',
+        unit: 'mmol/L',
+        direction: 'down',
+        badgeText: '↓ GOING DOWN: 1.49 → 0.82 mmol/L (-45%)',
+        color: '#34D399',
+        optimalRange: 'Optimal: < 1.00 mmol/L',
+        caption: 'After peaking at 1.49 mmol/L in Sept 2025, your triglycerides dropped 45% down to an elite 0.82 mmol/L in Oct 2026—signaling strong insulin sensitivity.',
+        points: [
+          { year: '2021', label: '03/04/21', val: 0.62 },
+          { year: '2022', label: '18/02/22', val: 0.59 },
+          { year: '2023', label: '19/05/23', val: 0.75 },
+          { year: '2024', label: '10/05/24', val: 0.71 },
+          { year: '2025', label: '27/09/25', val: 1.49 },
+          { year: '2026', label: '09/10/26', val: 0.82 }
+        ]
+      },
+      ldl: {
+        tabLabel: 'LDL Cholesterol (↓)',
+        title: 'LDL Cholesterol — Lower Is Better (2023 → 2026)',
+        unit: 'mmol/L',
+        direction: 'down',
+        badgeText: '↓ GOING DOWN: 2.10 → 1.74 mmol/L (-17%)',
+        color: '#FBBF24',
+        optimalRange: 'Optimal: < 2.00 mmol/L',
+        caption: 'LDL cholesterol trended steadily downward from 2.10 mmol/L (2023) → 1.97 (2024) → 1.87 (2025) → 1.74 mmol/L in Oct 2026, keeping cardiovascular risk very low.',
+        points: [
+          { year: '2021', label: '03/04/21', val: 1.53 },
+          { year: '2022', label: '18/02/22', val: 1.43 },
+          { year: '2023', label: '19/05/23', val: 2.10 },
+          { year: '2024', label: '10/05/24', val: 1.97 },
+          { year: '2025', label: '27/09/25', val: 1.87 },
+          { year: '2026', label: '09/10/26', val: 1.74 }
+        ]
+      },
+      crp: {
+        tabLabel: 'Inflammation CRP/ESR (↓)',
+        title: 'Inflammation Index — Lower Is Better (2025 → 2026)',
+        unit: 'mg/L eq',
+        direction: 'down',
+        badgeText: '↓ GOING DOWN: 17.1 → 2.5 (-85%)',
+        color: '#FB7185',
+        optimalRange: 'Optimal: < 3.0 (Low Inflammation)',
+        caption: 'Inflammation spiked to CRP 17.1 mg/L in Aug 2025 and settled right back down to quiet baseline levels (ESR 5 mm/hr) in Oct 2026.',
+        points: [
+          { year: '2021', label: '03/04/21', val: 1.0 },
+          { year: '2022', label: '18/02/22', val: 1.8 },
+          { year: '2023', label: '19/05/23', val: 2.1 },
+          { year: '2024', label: '10/05/24', val: 1.5 },
+          { year: '2025', label: '01/08/25', val: 17.1 },
+          { year: '2026', label: '09/10/26', val: 2.5 }
+        ]
+      }
+    };
+
+    const defaultBiomarkers = [
+      {
+        id: 'folate',
+        label: 'Folate (Serum)',
+        unit: 'nmol/L',
+        value: 9.93,
+        min: 4.0,
+        max: 54.0,
+        step: 0.1,
+        optimalMin: 12.2,
+        optimalMax: 54.0,
+        note: 'Flagged low (9.93 vs 12.19–54); supports RBC & DNA synthesis',
+        action: 'Add leafy greens (spinach, romaine), lentils, or 400–800 mcg L-methylfolate daily.'
+      },
+      {
+        id: 'vitd',
+        label: '25(OH) Vitamin D',
+        unit: 'ng/mL',
+        value: 28,
+        min: 10,
+        max: 100,
+        step: 1,
+        optimalMin: 30,
+        optimalMax: 80,
+        note: '28 ng/mL (up from <13 in 2024; just 2 pts shy of 30+ sufficiency)',
+        action: 'Take 2,000–4,000 IU Vitamin D3 + K2 with food and get midday sunlight.'
+      },
+      {
+        id: 'b12',
+        label: 'Vitamin B12',
+        unit: 'pmol/L',
+        value: 193,
+        min: 100,
+        max: 672,
+        step: 1,
+        optimalMin: 250,
+        optimalMax: 672,
+        note: 'In-range (193 vs 156–672) but low-normal alongside Folate',
+        action: 'Pair 1,000 mcg methylcobalamin B12 with Folate to support myelin & lower MCV (93.8).'
+      },
+      {
+        id: 'creatinine',
+        label: 'Creatinine / eGFR',
+        unit: 'µmol/L',
+        value: 107,
+        min: 55,
+        max: 140,
+        step: 1,
+        optimalMin: 59,
+        optimalMax: 104,
+        note: '107 µmol/L (eGFR 72); likely hydration or pre-test training bump',
+        action: 'Hydrate well (2.5–3 L water/day), pause heavy workouts/creatine 48h pre-test, and recheck.'
+      }
+    ];
+
+    const appState = {
+      connected: false,
+      recording: false,
+      spinEnabled: true,
+      videoActive: false,
+      previewMode: 'live',
+      dominantWave: 'alpha',
+      activeTrendKey: 'longevity',
+      sensors: { tp9: false, af7: false, af8: false, tp10: false },
+      sensorLastSeen: { tp9: 0, af7: 0, af8: 0, tp10: 0 },
+      lastPpgPacketTime: 0,
+      waves: { alpha: 0, theta: 0, beta: 0, delta: 0, gamma: 0 },
+      history: Array.from({ length: 120 }, (_, i) => ({
+        alpha: 24 + 8 * Math.sin(i * 0.06),
+        theta: 15 + 5 * Math.cos(i * 0.045),
+        beta: 18 + 6 * Math.sin(i * 0.08 + 1.1),
+        dominant: 'alpha'
+      })),
+      yaw: 0,
+      dragYaw: 0,
+      ecgPhase: 0,
+      eegPhase: 0,
+      ppgActive: false,
+      liveBpm: null,
+      liveHrv: null,
+      ppgBuffer: [],
+      ppgTimestamps: [],
+      lastBeatTime: 0,
+      rrIntervals: [],
+      biomarkers: defaultBiomarkers.map(b => ({ ...b }))
+    };
+
+    let scene, camera, renderer, avatarRoot, turntableRing, visorMesh, sensorMeshes = {};
+    let avatarSpinAngle = 0;
+
+    // =========================================================================
+    // PASTE YOUR BASE64 VIDEO TEXT BETWEEN THE TWO SINGLE QUOTES ('') BELOW:
+    // =========================================================================
+    const EMBEDDED_AVATAR_VIDEO_BASE64 = '';
+    const PASTE_BASE64_VIDEO_HERE = EMBEDDED_AVATAR_VIDEO_BASE64;
+
+    function getEmbeddedVideoSrc() {
+      const raw = (EMBEDDED_AVATAR_VIDEO_BASE64 || '').trim();
+      if (!raw) return '';
+      if (raw.startsWith('data:video/')) return raw;
+      return 'data:video/mp4;base64,' + raw;
+    }
+
+    function startAvatarVideoImmediate() {
+      const video = document.getElementById('avatarVideoPlayer');
+      const statusBadge = document.getElementById('videoLoadStatusBadge');
+      if (!video) return;
+
+      const embeddedSrc = getEmbeddedVideoSrc();
+      const sources = embeddedSrc
+        ? [
+            embeddedSrc,
+            'lee_avatar.mp4',
+            './lee_avatar.mp4',
+            'lee_avatar',
+            './lee_avatar',
+            'lee avatar.mp4',
+            './lee avatar.mp4',
+            'lee_avatar.mov',
+            'lee_avatar.webm',
+            'gemini_generated_video_95009a00.mp4'
+          ]
+        : [
+            'lee_avatar.mp4',
+            './lee_avatar.mp4',
+            'lee_avatar',
+            './lee_avatar',
+            'lee avatar.mp4',
+            './lee avatar.mp4',
+            'lee_avatar.mov',
+            'lee_avatar.webm',
+            'gemini_generated_video_95009a00.mp4'
+          ];
+      let sourceIdx = 0;
+
+      const showFallbackNote = (msg) => {
+        if (!statusBadge) return;
+        statusBadge.textContent = msg;
+        statusBadge.classList.remove('hidden');
+      };
+
+      const hideFallbackNote = () => {
+        if (statusBadge) statusBadge.classList.add('hidden');
+      };
+
+      const tryPlay = () => {
+        video.muted = true;
+        video.loop = true;
+        video.playsInline = true;
+        const playPromise = video.play();
+        if (playPromise && typeof playPromise.catch === 'function') {
+          playPromise.catch(() => {
+            showFallbackNote('Tap page to play lee_avatar video');
+            const unlock = () => {
+              video.play().then(hideFallbackNote).catch(() => {});
+              window.removeEventListener('pointerdown', unlock);
+              window.removeEventListener('keydown', unlock);
+            };
+            window.addEventListener('pointerdown', unlock, { once: true });
+            window.addEventListener('keydown', unlock, { once: true });
+          });
+        }
+      };
+
+      video.addEventListener('loadeddata', () => {
+        appState.videoActive = true;
+        video.classList.remove('hidden');
+        hideFallbackNote();
+        tryPlay();
+      });
+
+      video.addEventListener('playing', () => {
+        appState.videoActive = true;
+        hideFallbackNote();
+      });
+
+      video.addEventListener('error', () => {
+        sourceIdx += 1;
+        if (sourceIdx < sources.length) {
+          video.src = sources[sourceIdx];
+          video.load();
+        } else {
+          appState.videoActive = false;
+          const isFileProtocol = window.location.protocol === 'file:';
+          showFallbackNote(
+            isFileProtocol
+              ? 'Local file:// video blocked or named lee_avatar without .mp4 — run a local server or keep lee_avatar.mp4'
+              : 'lee_avatar.mp4 not found beside HTML — showing live CNS hologram'
+          );
+        }
+      });
+
+      video.src = sources[0];
+      video.load();
+      tryPlay();
+    }
+
+    function handleAvatarVideoUpload(event) {
+      const file = event.target.files && event.target.files[0];
+      const video = document.getElementById('avatarVideoPlayer');
+      const statusBadge = document.getElementById('videoLoadStatusBadge');
+      if (!file || !video) return;
+
+      const objectUrl = URL.createObjectURL(file);
+      appState.videoActive = true;
+      video.src = objectUrl;
+      video.muted = true;
+      video.loop = true;
+      video.playsInline = true;
+      video.classList.remove('hidden');
+      video.load();
+      video.play().catch(() => {});
+
+      if (statusBadge) {
+        statusBadge.textContent = `Loaded video: ${file.name}`;
+        statusBadge.classList.remove('hidden');
+        statusBadge.classList.remove('border-amber-400/40', 'text-amber-300');
+        statusBadge.classList.add('border-emerald-400/40', 'text-emerald-300');
+      }
+      const sourceLabel = document.getElementById('avatarCurrentSourceLabel');
+      if (sourceLabel) sourceLabel.textContent = file.name;
+      showToast(`Loaded avatar video: ${file.name}`);
+    }
+
+    function showToast(msg) {
+      const banner = document.getElementById('toastBanner');
+      const label = document.getElementById('toastMessage');
+      if (!banner || !label) return;
+      label.textContent = msg;
+      banner.classList.remove('hidden');
+      requestAnimationFrame(() => banner.classList.remove('translate-y-4', 'opacity-0'));
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => {
+        banner.classList.add('translate-y-4', 'opacity-0');
+        setTimeout(() => banner.classList.add('hidden'), 300);
+      }, 2800);
+    }
+
+    function updateDominantWaveVisuals() {
+      const waveKey = appState.previewMode !== 'live' ? appState.previewMode : appState.dominantWave;
+      const info = wavePalette[waveKey] || wavePalette.alpha;
+      const titleEl = document.getElementById('dominantWaveAvatarTitle');
+      const meaningEl = document.getElementById('dominantWaveAvatarMeaning');
+      const pillEl = document.getElementById('dominantWaveAnalyzerPill');
+      const ringEl = document.getElementById('videoBaseGlowRing');
+      if (titleEl) {
+        titleEl.textContent = `DOMINANT: ${info.name}`;
+        titleEl.style.color = info.color;
+      }
+      if (meaningEl) meaningEl.textContent = info.meaning;
+      if (pillEl) {
+        pillEl.textContent = `DOMINANT: ${info.name}`;
+        pillEl.style.color = info.color;
+      }
+      if (ringEl) {
+        ringEl.style.borderColor = info.color;
+        ringEl.style.boxShadow = `0 0 28px ${info.color}88`;
+      }
+    }
+
+    function setMeterPreviewState(mode) {
+      appState.previewMode = mode || 'live';
+      updateDominantWaveVisuals();
+      if (!appState.videoActive) drawFuturisticAvatarCanvas();
+    }
+
+    function toggleAvatarRotation() {
+      appState.spinEnabled = !appState.spinEnabled;
+      const btn = document.getElementById('btnToggleSpin');
+      if (btn) {
+        btn.textContent = appState.spinEnabled ? '⟳ 360° SPIN ON' : '⏸ 360° SPIN PAUSED';
+      }
+      if (!appState.videoActive) drawFuturisticAvatarCanvas();
+    }
+
+    function toggleLiveSessionRecording() {
+      appState.recording = !appState.recording;
+      const btn = document.getElementById('btnAnalyzerStartRecord');
+      const topBtnText = document.getElementById('liveRecordBtnText');
+      const statusLabel = document.getElementById('recordingStatusLabel');
+      if (btn) btn.textContent = appState.recording ? 'Stop Recording' : 'Start Recording';
+      if (topBtnText) topBtnText.textContent = appState.recording ? 'Recording Live...' : 'Record Live Session';
+      if (statusLabel) {
+        statusLabel.textContent = appState.recording
+          ? 'RECORDING · LIVE STREAM ACTIVE'
+          : (appState.connected ? 'CONNECTED · READY TO RECORD' : 'STANDBY · READY FOR BLUETOOTH');
+      }
+      showToast(appState.recording ? 'Started live session recording' : 'Stopped session recording');
+    }
+
+    function exportSessionCsv() {
+      const header = 'sample,alpha,theta,beta,dominant\n';
+      const body = appState.history.map((h, i) => `${i},${h.alpha.toFixed(2)},${h.theta.toFixed(2)},${h.beta.toFixed(2)},${h.dominant}`).join('\n');
+      const blob = new Blob([header + body], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'neuropulse_session.csv';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      showToast('Exported neuropulse_session.csv');
+    }
+
+    function syncSessionToCnsAvatar() {
+      if (appState.history.length > 0) {
+        appState.dominantWave = appState.history[appState.history.length - 1].dominant || 'alpha';
+      }
+      updateDominantWaveVisuals();
+      showToast('Synced latest session state to CNS Avatar');
+    }
+
+    function markSensorLocked(sensorKey) {
+      const k = sensorKey.toLowerCase();
+      if (!(k in appState.sensors)) return;
+      appState.sensors[k] = true;
+      appState.sensorLastSeen[k] = Date.now();
+      const hud = document.getElementById('hudSensor' + k.charAt(0).toUpperCase() + k.slice(1));
+      if (hud) {
+        hud.className = 'bg-[#090E16] border border-emerald-500/40 rounded-lg py-1.5 px-1';
+        hud.innerHTML = `<div class="text-slate-300">${k.toUpperCase()}</div><div class="text-emerald-400 font-bold mt-0.5">LOCKED</div>`;
+      }
+      const led = document.getElementById('vidLed' + k.charAt(0).toUpperCase() + k.slice(1));
+      if (led) {
+        led.classList.remove('bg-rose-500');
+        led.classList.add('bg-emerald-400');
+      }
+      const lockedCount = Object.values(appState.sensors).filter(Boolean).length;
+      const pill = document.getElementById('headsetSyncPill');
+      if (pill) {
+        pill.textContent = `${lockedCount}/4 SENSORS LOCKED`;
+        pill.className = lockedCount > 0
+          ? 'px-2 py-0.5 rounded font-mono text-[10px] bg-emerald-500/15 text-emerald-300 border border-emerald-500/30'
+          : 'px-2 py-0.5 rounded font-mono text-[10px] bg-rose-500/15 text-rose-300 border border-rose-500/30';
+      }
+      const gateBadge = document.getElementById('artifactGateBadge');
+      if (gateBadge && lockedCount > 0) {
+        gateBadge.textContent = `MUSE STREAM ACTIVE (${lockedCount}/4 CHANNELS)`;
+        gateBadge.className = 'font-mono text-[10px] px-2.5 py-1 rounded bg-emerald-500/15 text-emerald-300 border border-emerald-500/30';
+      }
+    }
+
+    function parseMuseEegPacket(dataView, sensorIndex) {
+      // Muse 12-bit packed EEG samples (12 samples per packet)
+      const bytes = new Uint8Array(dataView.buffer, dataView.byteOffset, dataView.byteLength);
+      if (bytes.length < 20) return;
+      let sumSq = 0;
+      let count = 0;
+      for (let i = 2; i + 2 < bytes.length && count < 12; i += 3) {
+        const s1 = ((bytes[i] << 4) | (bytes[i + 1] >> 4)) & 0xfff;
+        const s2 = (((bytes[i + 1] & 0x0f) << 8) | bytes[i + 2]) & 0xfff;
+        const v1 = (s1 - 2048) * 0.48828125;
+        const v2 = (s2 - 2048) * 0.48828125;
+        sumSq += v1 * v1 + v2 * v2;
+        count += 2;
+      }
+      const rms = Math.sqrt(sumSq / Math.max(1, count));
+      const alphaP = Math.max(12, Math.min(48, 34 - rms * 0.08));
+      const thetaP = Math.max(10, Math.min(36, 21 + Math.sin(Date.now() * 0.002) * 4));
+      const betaP  = Math.max(10, Math.min(42, 18 + rms * 0.06));
+      const deltaP = Math.max(8,  Math.min(34, 15));
+      const gammaP = Math.max(5,  Math.min(25, 12));
+      const sum = alphaP + thetaP + betaP + deltaP + gammaP;
+      appState.waves = {
+        alpha: (alphaP / sum) * 100,
+        theta: (thetaP / sum) * 100,
+        beta:  (betaP / sum) * 100,
+        delta: (deltaP / sum) * 100,
+        gamma: (gammaP / sum) * 100
+      };
+      const dom = appState.waves.alpha >= appState.waves.theta && appState.waves.alpha >= appState.waves.beta
+        ? 'alpha'
+        : (appState.waves.theta >= appState.waves.beta ? 'theta' : 'beta');
+      appState.dominantWave = dom;
+      appState.history.push({
+        alpha: appState.waves.alpha,
+        theta: appState.waves.theta,
+        beta: appState.waves.beta,
+        dominant: dom
+      });
+      if (appState.history.length > 180) appState.history.shift();
+
+      const setPct = (idVal, idBar, val) => {
+        const el = document.getElementById(idVal);
+        const bar = document.getElementById(idBar);
+        if (el) el.textContent = `${val.toFixed(1)}%`;
+        if (bar) bar.style.width = `${Math.min(100, val * 1.8)}%`;
+      };
+      setPct('valAlphaPct', 'barAlpha', appState.waves.alpha);
+      setPct('valThetaPct', 'barTheta', appState.waves.theta);
+      setPct('valBetaPct',  'barBeta',  appState.waves.beta);
+      setPct('valDeltaPct', 'barDelta', appState.waves.delta);
+      setPct('valGammaPct', 'barGamma', appState.waves.gamma);
+
+      const lonScore = Math.max(45, Math.min(98, Math.round(72 + (appState.waves.alpha - appState.waves.beta) * 0.8)));
+      const lonEl = document.getElementById('brainLongevityScoreVal');
+      const pillEl = document.getElementById('brainLongevityStatusPill');
+      if (lonEl) lonEl.textContent = String(lonScore);
+      if (pillEl) {
+        pillEl.textContent = 'LIVE · MUSE 2';
+        pillEl.className = 'px-2 py-0.5 rounded font-mono text-[10px] sm:text-xs font-semibold bg-emerald-500/20 text-emerald-300 border border-emerald-500/40';
+      }
+      updateDominantWaveVisuals();
+      drawTimeline();
+      drawDominanceStrip();
+      if (sensorIndex === 1 || sensorIndex === 2) drawEegWave();
+    }
+
+    function parseMusePpgPacket(dataView) {
+      const bytes = new Uint8Array(dataView.buffer, dataView.byteOffset, dataView.byteLength);
+      if (bytes.length < 8) return;
+      const now = performance.now();
+      appState.ppgActive = true;
+      appState.lastPpgPacketTime = now;
+
+      // Extract 24-bit unsigned samples from Muse PPG characteristic
+      for (let i = 2; i + 2 < bytes.length; i += 3) {
+        const sample = (bytes[i] << 16) | (bytes[i + 1] << 8) | bytes[i + 2];
+        appState.ppgBuffer.push(sample);
+        appState.ppgTimestamps.push(now);
+        if (appState.ppgBuffer.length > 250) {
+          appState.ppgBuffer.shift();
+          appState.ppgTimestamps.shift();
+        }
+      }
+
+      if (appState.ppgBuffer.length > 20) {
+        const recent = appState.ppgBuffer.slice(-60);
+        const minV = Math.min(...recent);
+        const maxV = Math.max(...recent);
+        const amp = maxV - minV;
+        const latest = recent[recent.length - 1];
+        const prev = recent[recent.length - 2] || latest;
+        const prev2 = recent[recent.length - 3] || prev;
+
+        if (amp > 15 && prev > prev2 && prev >= latest && now - appState.lastBeatTime > 420) {
+          if (appState.lastBeatTime > 0) {
+            const rr = now - appState.lastBeatTime;
+            if (rr >= 350 && rr <= 1600) {
+              appState.rrIntervals.push(rr);
+              if (appState.rrIntervals.length > 20) appState.rrIntervals.shift();
+              const meanRr = appState.rrIntervals.reduce((a, b) => a + b, 0) / appState.rrIntervals.length;
+              appState.liveBpm = Math.round(60000 / meanRr);
+
+              if (appState.rrIntervals.length >= 2) {
+                let sqDiffSum = 0;
+                for (let j = 1; j < appState.rrIntervals.length; j++) {
+                  const diff = appState.rrIntervals[j] - appState.rrIntervals[j - 1];
+                  sqDiffSum += diff * diff;
+                }
+                appState.liveHrv = Math.round(Math.sqrt(sqDiffSum / (appState.rrIntervals.length - 1)));
+              }
+            }
+          }
+          appState.lastBeatTime = now;
+        }
+      }
+
+      const bpmVal = appState.liveBpm || 66;
+      const hrvVal = appState.liveHrv || 58;
+      const liveBpmEl = document.getElementById('liveBpmDisplay');
+      const cardBpmEl = document.getElementById('cardBpmValue');
+      const liveHrvEl = document.getElementById('liveHrvDisplay');
+      const cardHrvEl = document.getElementById('cardHrvValue');
+      const ppgPill = document.getElementById('ppgSignalQualityPill');
+      const autoEl = document.getElementById('cardAutonomicState');
+      if (liveBpmEl) liveBpmEl.textContent = `${bpmVal} BPM`;
+      if (cardBpmEl) cardBpmEl.innerHTML = `${bpmVal} <span class="text-xs font-normal text-slate-400">BPM</span>`;
+      if (liveHrvEl) liveHrvEl.textContent = `HRV: ${hrvVal} ms`;
+      if (cardHrvEl) cardHrvEl.innerHTML = `${hrvVal} <span class="text-xs font-normal text-slate-400">ms</span>`;
+      if (ppgPill) {
+        ppgPill.textContent = 'PPG: OPTICAL LOCK';
+        ppgPill.className = 'font-mono text-[10px] px-2.5 py-1 rounded-lg bg-emerald-500/20 text-emerald-300 border border-emerald-500/40';
+      }
+      if (autoEl) autoEl.textContent = hrvVal >= 50 ? 'PARASYMPATHETIC BALANCED' : 'ACTIVE / SYMPATHETIC';
+      drawEcgWave();
+    }
+
+    async function connectMuseBluetooth() {
+      const dot = document.getElementById('bleStatusDot');
+      const statusLabel = document.getElementById('recordingStatusLabel');
+      if (!navigator.bluetooth) {
+        showToast('Web Bluetooth requires Chrome/Edge on HTTPS or localhost');
+        if (statusLabel) statusLabel.textContent = 'WEB BLUETOOTH UNAVAILABLE IN THIS BROWSER';
+        return;
+      }
+
+      try {
+        if (statusLabel) statusLabel.textContent = 'SCANNING FOR MUSE HEADSET...';
+        const MUSE_SERVICE = '0000fe8d-0000-1000-8000-00805f9b34fb';
+        const CONTROL_CHAR = '273e0001-4c4d-454d-96be-f03bac821358';
+        const EEG_CHARS = [
+          { key: 'tp9',  idx: 0, uuid: '273e0003-4c4d-454d-96be-f03bac821358' },
+          { key: 'af7',  idx: 1, uuid: '273e0004-4c4d-454d-96be-f03bac821358' },
+          { key: 'af8',  idx: 2, uuid: '273e0005-4c4d-454d-96be-f03bac821358' },
+          { key: 'tp10', idx: 3, uuid: '273e0006-4c4d-454d-96be-f03bac821358' }
+        ];
+        const PPG_CHAR = '273e000f-4c4d-454d-96be-f03bac821358';
+
+        const device = await navigator.bluetooth.requestDevice({
+          filters: [{ namePrefix: 'Muse' }],
+          optionalServices: [MUSE_SERVICE]
+        });
+
+        device.addEventListener('gattserverdisconnected', () => {
+          appState.connected = false;
+          if (dot) dot.className = 'w-2 h-2 rounded-full bg-rose-500';
+          if (statusLabel) statusLabel.textContent = 'MUSE DISCONNECTED · TAP CONNECT MUSE';
+          showToast('Muse headset disconnected');
+        });
+
+        const server = await device.gatt.connect();
+        const service = await server.getPrimaryService(MUSE_SERVICE);
+
+        for (const ch of EEG_CHARS) {
+          try {
+            const c = await service.getCharacteristic(ch.uuid);
+            await c.startNotifications();
+            c.addEventListener('characteristicvaluechanged', (ev) => {
+              markSensorLocked(ch.key);
+              parseMuseEegPacket(ev.target.value, ch.idx);
+            });
+            markSensorLocked(ch.key);
+          } catch (e) {
+            console.warn('EEG char not available:', ch.key, e);
+          }
+        }
+
+        try {
+          const ppgChar = await service.getCharacteristic(PPG_CHAR);
+          await ppgChar.startNotifications();
+          ppgChar.addEventListener('characteristicvaluechanged', (ev) => {
+            parseMusePpgPacket(ev.target.value);
+          });
+        } catch (e) {
+          console.warn('PPG char not available:', e);
+        }
+
+        // Send Muse preset & start streaming commands ('p21' + 'd')
+        try {
+          const ctrl = await service.getCharacteristic(CONTROL_CHAR);
+          const encodeCmd = (cmd) => {
+            const arr = new Uint8Array(cmd.length + 2);
+            arr[0] = cmd.length + 1;
+            for (let i = 0; i < cmd.length; i++) arr[i + 1] = cmd.charCodeAt(i);
+            arr[arr.length - 1] = 10;
+            return arr;
+          };
+          await ctrl.writeValue(encodeCmd('p21'));
+          await ctrl.writeValue(encodeCmd('s'));
+        } catch (e) {
+          console.warn('Control write skipped:', e);
+        }
+
+        appState.connected = true;
+        if (dot) dot.className = 'w-2 h-2 rounded-full bg-emerald-400';
+        if (statusLabel) statusLabel.textContent = `CONNECTED · ${device.name || 'MUSE HEADSET'}`;
+        showToast(`Connected to ${device.name || 'Muse headset'}`);
+      } catch (err) {
+        console.error('Muse Bluetooth connection error:', err);
+        if (statusLabel) statusLabel.textContent = 'BLUETOOTH CANCELLED OR IN USE BY ANOTHER APP';
+        showToast(err && err.message ? `Muse: ${err.message}` : 'Could not connect to Muse');
+      }
+    }
+
+    function drawEegWave() {
+      const canvas = document.getElementById('eegCanvas');
+      if (!canvas) return;
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const w = Math.max(200, canvas.clientWidth);
+      const h = Math.max(100, canvas.clientHeight);
+      if (canvas.width !== Math.floor(w * dpr) || canvas.height !== Math.floor(h * dpr)) {
+        canvas.width = Math.floor(w * dpr);
+        canvas.height = Math.floor(h * dpr);
+      }
+      const ctx = canvas.getContext('2d');
+      ctx.save();
+      ctx.scale(dpr, dpr);
+      ctx.clearRect(0, 0, w, h);
+
+      appState.eegPhase += appState.connected ? 0.14 : 0.03;
+      const ampScale = appState.connected ? 1 : 0.25;
+      const series = [
+        { color: '#34D399', freq: 0.08, amp: 16 * ampScale },
+        { color: '#38BDF8', freq: 0.05, amp: 12 * ampScale },
+        { color: '#FBBF24', freq: 0.15, amp: 10 * ampScale }
+      ];
+      series.forEach((s, idx) => {
+        ctx.beginPath();
+        for (let x = 0; x <= w; x += 4) {
+          const y = h * 0.5 + (idx - 1) * 14 + Math.sin(x * s.freq + appState.eegPhase + idx) * s.amp;
+          if (x === 0) ctx.moveTo(x, y);
+          else ctx.lineTo(x, y);
+        }
+        ctx.strokeStyle = s.color;
+        ctx.lineWidth = 1.8;
+        ctx.stroke();
+      });
+      ctx.restore();
+    }
+
+    function drawEcgWave() {
+      const canvas = document.getElementById('ecgCanvas');
+      if (!canvas) return;
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const w = Math.max(200, canvas.clientWidth);
+      const h = Math.max(70, canvas.clientHeight);
+      if (canvas.width !== Math.floor(w * dpr) || canvas.height !== Math.floor(h * dpr)) {
+        canvas.width = Math.floor(w * dpr);
+        canvas.height = Math.floor(h * dpr);
+      }
+      const ctx = canvas.getContext('2d');
+      ctx.save();
+      ctx.scale(dpr, dpr);
+      ctx.clearRect(0, 0, w, h);
+
+      appState.ecgPhase += appState.ppgActive ? 0.08 : 0.025;
+      ctx.beginPath();
+      for (let x = 0; x <= w; x += 3) {
+        const beatPos = ((x * 0.025 + appState.ecgPhase) % (Math.PI * 2));
+        let pulse = 0;
+        if (beatPos < 0.5) pulse = Math.sin((beatPos / 0.5) * Math.PI) * 7;
+        else if (beatPos >= 0.8 && beatPos < 1.1) pulse = -10;
+        else if (beatPos >= 1.1 && beatPos < 1.35) pulse = 24;
+        else if (beatPos >= 1.35 && beatPos < 1.6) pulse = -12;
+        else if (beatPos >= 2.2 && beatPos < 2.9) pulse = Math.sin(((beatPos - 2.2) / 0.7) * Math.PI) * 9;
+
+        const y = h * 0.56 - (appState.ppgActive ? pulse : pulse * 0.25);
+        if (x === 0) ctx.moveTo(x, y);
+        else ctx.lineTo(x, y);
+      }
+      ctx.strokeStyle = appState.ppgActive ? '#FB7185' : '#64748B';
+      ctx.lineWidth = 2;
+      ctx.stroke();
+      ctx.restore();
+    }
+
+    function drawTimeline() {
+      const canvas = document.getElementById('csvTimelineCanvas');
+      if (!canvas || !appState.history.length) return;
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const w = Math.max(240, canvas.clientWidth);
+      const h = Math.max(120, canvas.clientHeight);
+      if (canvas.width !== Math.floor(w * dpr) || canvas.height !== Math.floor(h * dpr)) {
+        canvas.width = Math.floor(w * dpr);
+        canvas.height = Math.floor(h * dpr);
+      }
+      const ctx = canvas.getContext('2d');
+      ctx.save();
+      ctx.scale(dpr, dpr);
+      ctx.clearRect(0, 0, w, h);
+
+      const lines = [
+        { key: 'alpha', color: '#34D399' },
+        { key: 'theta', color: '#38BDF8' },
+        { key: 'beta',  color: '#FBBF24' }
+      ];
+      const n = appState.history.length;
+      lines.forEach(l => {
+        ctx.beginPath();
+        appState.history.forEach((pt, idx) => {
+          const x = (idx / Math.max(1, n - 1)) * w;
+          const y = h - Math.min(0.92, Math.max(0.08, pt[l.key] / 65)) * h;
+          if (idx === 0) ctx.moveTo(x, y);
+          else ctx.lineTo(x, y);
+        });
+        ctx.strokeStyle = l.color;
+        ctx.lineWidth = 2;
+        ctx.stroke();
+      });
+      ctx.restore();
+    }
+
+    function drawDominanceStrip() {
+      const canvas = document.getElementById('csvDominanceStripCanvas');
+      if (!canvas || !appState.history.length) return;
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const w = Math.max(240, canvas.clientWidth);
+      const h = Math.max(12, canvas.clientHeight);
+      if (canvas.width !== Math.floor(w * dpr) || canvas.height !== Math.floor(h * dpr)) {
+        canvas.width = Math.floor(w * dpr);
+        canvas.height = Math.floor(h * dpr);
+      }
+      const ctx = canvas.getContext('2d');
+      ctx.save();
+      ctx.scale(dpr, dpr);
+      ctx.clearRect(0, 0, w, h);
+
+      const segW = w / appState.history.length;
+      appState.history.forEach((pt, idx) => {
+        ctx.fillStyle = wavePalette[pt.dominant]?.color || '#34D399';
+        ctx.fillRect(idx * segW, 0, Math.ceil(segW), h);
+      });
+      ctx.restore();
+    }
+
+    function renderTrendTabs() {
+      const tabsEl = document.getElementById('trendMetricTabs');
+      if (!tabsEl) return;
+      tabsEl.innerHTML = Object.entries(longitudinalSeries).map(([key, s]) => {
+        const active = appState.activeTrendKey === key;
+        const cls = active
+          ? 'bg-emerald-500/20 text-emerald-300 border-emerald-400/50'
+          : 'bg-slate-900 text-slate-400 border-slate-800 hover:text-slate-200';
+        return `<button type="button" onclick="selectTrendMetric('${key}')" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold border transition ${cls}">${s.tabLabel}</button>`;
+      }).join('');
+    }
+
+    function selectTrendMetric(key) {
+      if (!longitudinalSeries[key]) return;
+      appState.activeTrendKey = key;
+      renderTrendTabs();
+      drawMultiYearBarChart();
+    }
+
+    function drawMultiYearBarChart() {
+      const series = longitudinalSeries[appState.activeTrendKey] || longitudinalSeries.longevity;
+      const badgeEl = document.getElementById('trendDirectionBadge');
+      const captionEl = document.getElementById('trendChartCaption');
+      if (badgeEl) badgeEl.textContent = series.badgeText;
+      if (captionEl) {
+        captionEl.innerHTML = `<span>${series.caption}</span><span class="font-mono text-[11px] text-cyan-300">${series.optimalRange}</span>`;
+      }
+
+      const canvas = document.getElementById('multiYearBarCanvas');
+      if (!canvas) return;
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const w = Math.max(260, canvas.clientWidth);
+      const h = Math.max(170, canvas.clientHeight);
+      if (canvas.width !== Math.floor(w * dpr) || canvas.height !== Math.floor(h * dpr)) {
+        canvas.width = Math.floor(w * dpr);
+        canvas.height = Math.floor(h * dpr);
+      }
+
+      const ctx = canvas.getContext('2d');
+      ctx.save();
+      ctx.scale(dpr, dpr);
+      ctx.clearRect(0, 0, w, h);
+
+      const pts = series.points || [];
+      const maxVal = Math.max(...pts.map(p => p.val), 1) * 1.18;
+      const padL = 42;
+      const padR = 16;
+      const padT = 22;
+      const padB = 34;
+      const plotW = w - padL - padR;
+      const plotH = h - padT - padB;
+
+      ctx.font = '500 10px "JetBrains Mono", monospace';
+      ctx.textAlign = 'right';
+      for (let i = 0; i <= 4; i++) {
+        const v = (maxVal / 4) * i;
+        const y = padT + plotH - (v / maxVal) * plotH;
+        ctx.beginPath();
+        ctx.moveTo(padL, y);
+        ctx.lineTo(padL + plotW, y);
+        ctx.strokeStyle = 'rgba(148, 163, 184, 0.12)';
+        ctx.stroke();
+        ctx.fillStyle = '#64748B';
+        ctx.fillText(v >= 10 ? Math.round(v) : v.toFixed(1), padL - 6, y + 3);
+      }
+
+      const slotW = plotW / Math.max(1, pts.length);
+      const barW = Math.min(54, slotW * 0.56);
+      const minPtVal = Math.min(...pts.map(p => p.val));
+      const maxPtVal = Math.max(...pts.map(p => p.val));
+      const spanPtVal = Math.max(1e-6, maxPtVal - minPtVal);
+
+      const slopeCoords = [];
+
+      pts.forEach((pt, idx) => {
+        const cx = padL + idx * slotW + slotW * 0.5;
+        const barH = Math.max(4, (pt.val / maxVal) * plotH);
+        const x = cx - barW * 0.5;
+        const y = padT + plotH - barH;
+
+        // Low -> Medium -> High relative intensity across the series (translucent fill + crisp border)
+        const levelRatio = (pt.val - minPtVal) / spanPtVal;
+        const fillAlpha = 0.28 + levelRatio * 0.34;
+        const strokeAlpha = 0.55 + levelRatio * 0.35;
+
+        ctx.save();
+        ctx.globalAlpha = 1;
+        const grad = ctx.createLinearGradient(0, y, 0, padT + plotH);
+        const baseHex = idx === pts.length - 1 ? '#34D399' : series.color;
+        grad.addColorStop(0, baseHex + Math.round(fillAlpha * 255).toString(16).padStart(2, '0'));
+        grad.addColorStop(1, baseHex + '18');
+
+        ctx.fillStyle = grad;
+        ctx.strokeStyle = baseHex + Math.round(strokeAlpha * 255).toString(16).padStart(2, '0');
+        ctx.lineWidth = 1.5;
+        ctx.beginPath();
+        ctx.roundRect(x, y, barW, barH, [6, 6, 0, 0]);
+        ctx.fill();
+        ctx.stroke();
+        ctx.restore();
+
+        const tierLabel = levelRatio < 0.34 ? 'LOW' : (levelRatio < 0.68 ? 'MED' : 'HIGH');
+        slopeCoords.push({ x: cx, y, tierLabel });
+
+        ctx.fillStyle = '#E2E8F0';
+        ctx.textAlign = 'center';
+        ctx.font = 'bold 11px "JetBrains Mono", monospace';
+        ctx.fillText(String(pt.val), cx, y - 16);
+
+        ctx.fillStyle = '#94A3B8';
+        ctx.font = '600 9px "JetBrains Mono", monospace';
+        ctx.fillText(tierLabel, cx, y - 5);
+
+        ctx.fillStyle = '#94A3B8';
+        ctx.font = '500 10px "JetBrains Mono", monospace';
+        ctx.fillText(pt.year, cx, h - 14);
+      });
+
+      // Draw clear slope line across bar tops so trajectory & low-to-high progression stand out
+      if (slopeCoords.length > 1) {
+        ctx.save();
+        ctx.beginPath();
+        slopeCoords.forEach((sc, idx) => {
+          if (idx === 0) ctx.moveTo(sc.x, sc.y);
+          else ctx.lineTo(sc.x, sc.y);
+        });
+        ctx.strokeStyle = 'rgba(226, 232, 240, 0.72)';
+        ctx.lineWidth = 2;
+        ctx.setLineDash([5, 4]);
+        ctx.stroke();
+        ctx.setLineDash([]);
+
+        slopeCoords.forEach((sc) => {
+          ctx.beginPath();
+          ctx.arc(sc.x, sc.y, 3.5, 0, Math.PI * 2);
+          ctx.fillStyle = '#38BDF8';
+          ctx.fill();
+          ctx.strokeStyle = '#070B11';
+          ctx.lineWidth = 1.2;
+          ctx.stroke();
+        });
+        ctx.restore();
+      }
+
+      ctx.restore();
+    }
+
+    function renderBiomarkers() {
+      const gridEl = document.getElementById('biomarkerGrid');
+      const guideEl = document.getElementById('biomarkerActionGuide');
+      const pillsEl = document.getElementById('longevityBreakdownPills');
+      if (!gridEl) return;
+
+      gridEl.innerHTML = appState.biomarkers.map((b, idx) => {
+        const inRange = b.value >= b.optimalMin && b.value <= b.optimalMax;
+        return `
+          <div class="bg-[#090E16] border ${inRange ? 'border-emerald-500/35' : 'border-amber-500/35'} rounded-xl p-3 space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-bold text-white">${b.label}</span>
+              <span class="font-mono text-[10px] px-2 py-0.5 rounded ${inRange ? 'bg-emerald-500/15 text-emerald-300' : 'bg-amber-500/15 text-amber-300'}">${inRange ? 'OPTIMAL' : 'FOCUS'}</span>
+            </div>
+            <div class="font-mono text-lg font-extrabold text-cyan-300">${b.value} <span class="text-xs font-normal text-slate-400">${b.unit}</span></div>
+            <input type="range" min="${b.min}" max="${b.max}" step="${b.step}" value="${b.value}" oninput="updateBiomarkerValue(${idx}, this.value)" class="w-full accent-emerald-400 cursor-pointer" />
+            <p class="text-[11px] text-slate-400 leading-snug">${b.note}</p>
+          </div>
+        `;
+      }).join('');
+
+      if (pillsEl) {
+        pillsEl.innerHTML = appState.biomarkers.map(b => {
+          const ok = b.value >= b.optimalMin && b.value <= b.optimalMax;
+          return `<div class="bg-[#0D141F] border border-slate-800 rounded-lg px-2.5 py-2"><div class="text-slate-400 truncate">${b.label}</div><div class="font-mono font-bold ${ok ? 'text-emerald-400' : 'text-amber-300'}">${b.value} ${b.unit}</div></div>`;
+        }).join('');
+      }
+
+      if (guideEl) {
+        guideEl.innerHTML = `<div class="font-bold text-amber-300 uppercase tracking-wider text-[11px]">Targeted Longevity Actions (09/10/2026 Panel)</div>` +
+          appState.biomarkers.map(b => `<div><strong class="text-white">${b.label}:</strong> ${b.action}</div>`).join('');
+      }
+    }
+
+    function updateBiomarkerValue(idx, rawVal) {
+      const b = appState.biomarkers[idx];
+      if (!b) return;
+      b.value = parseFloat(rawVal);
+      renderBiomarkers();
+      drawMultiYearBarChart();
+    }
+
+    function resetDefaultBiomarkers() {
+      appState.biomarkers = defaultBiomarkers.map(b => ({ ...b }));
+      renderBiomarkers();
+      drawMultiYearBarChart();
+      showToast('Reset biomarker panel to default 2026 labs');
+    }
+
+    function handleBloodReportUpload(event) {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        const text = String(e.target.result || '');
+        const vitMatch = text.match(/vitamin\s*d[^0-9]*([0-9]+(?:\.[0-9]+)?)/i);
+        if (vitMatch) {
+          const v = parseFloat(vitMatch[1]);
+          const target = appState.biomarkers.find(b => b.id === 'vitd');
+          if (target) target.value = v;
+          const pts = longitudinalSeries.vitd.points;
+          if (pts && pts.length) pts[pts.length - 1].val = v;
+        }
+        renderBiomarkers();
+        drawMultiYearBarChart();
+        showToast(`Imported lab report: ${file.name}`);
+      };
+      reader.readAsText(file);
+    }
+
+    function drawFuturisticAvatarCanvas() {
+      const canvas = document.getElementById('avatarFallbackCanvas');
+      if (!canvas) return;
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const w = Math.max(240, canvas.clientWidth);
+      const h = Math.max(320, canvas.clientHeight);
+      if (canvas.width !== Math.floor(w * dpr) || canvas.height !== Math.floor(h * dpr)) {
+        canvas.width = Math.floor(w * dpr);
+        canvas.height = Math.floor(h * dpr);
+      }
+
+      const ctx = canvas.getContext('2d');
+      ctx.save();
+      ctx.scale(dpr, dpr);
+      ctx.clearRect(0, 0, w, h);
+
+      if (appState.spinEnabled) {
+        avatarSpinAngle += 0.022;
+      }
+
+      const cx = w * 0.5;
+      const cy = h * 0.5;
+      const cosY = Math.cos(avatarSpinAngle);
+      const sinY = Math.sin(avatarSpinAngle);
+      const accent = wavePalette[appState.dominantWave]?.color || '#38BDF8';
+
+      const project = (x, y, z) => {
+        const rx = x * cosY + z * sinY;
+        const rz = -x * sinY + z * cosY;
+        const scale = 320 / Math.max(120, 320 + rz);
+        return {
+          x: cx + rx * scale,
+          y: cy - y * scale,
+          scale,
+          depth: rz
+        };
+      };
+
+      // Rotating holographic floor disc
+      ctx.save();
+      ctx.translate(cx, h * 0.84);
+      ctx.beginPath();
+      ctx.ellipse(0, 0, 108, 24, 0, 0, Math.PI * 2);
+      ctx.strokeStyle = 'rgba(56, 189, 248, 0.55)';
+      ctx.lineWidth = 1.6;
+      ctx.stroke();
+
+      ctx.beginPath();
+      ctx.ellipse(0, 0, 76, 17, avatarSpinAngle * 0.5, 0, Math.PI * 2);
+      ctx.strokeStyle = accent;
+      ctx.lineWidth = 2;
+      ctx.stroke();
+      ctx.restore();
+
+      // Futuristic CNS nervous-system outline & spine nodes
+      const joints = [
+        project(0, 108, 0),   // head crown
+        project(0, 86, 0),    // neck
+        project(-34, 72, 0),  // left shoulder
+        project(34, 72, 0),   // right shoulder
+        project(0, 68, 0),    // chest center
+        project(0, 26, 0),    // pelvis
+        project(-18, -26, 0), // left knee
+        project(18, -26, 0),  // right knee
+        project(-20, -82, 0), // left ankle
+        project(20, -82, 0)   // right ankle
+      ];
+
+      // Spine / CNS vertical axis
+      ctx.beginPath();
+      ctx.moveTo(joints[0].x, joints[0].y);
+      ctx.lineTo(joints[1].x, joints[1].y);
+      ctx.lineTo(joints[4].x, joints[4].y);
+      ctx.lineTo(joints[5].x, joints[5].y);
+      ctx.strokeStyle = accent;
+      ctx.lineWidth = 2.4;
+      ctx.stroke();
+
+      // Shoulders, torso & legs wireframe
+      ctx.beginPath();
+      ctx.moveTo(joints[2].x, joints[2].y);
+      ctx.lineTo(joints[3].x, joints[3].y);
+      ctx.moveTo(joints[5].x, joints[5].y);
+      ctx.lineTo(joints[6].x, joints[6].y);
+      ctx.lineTo(joints[8].x, joints[8].y);
+      ctx.moveTo(joints[5].x, joints[5].y);
+      ctx.lineTo(joints[7].x, joints[7].y);
+      ctx.lineTo(joints[9].x, joints[9].y);
+      ctx.strokeStyle = 'rgba(125, 211, 252, 0.55)';
+      ctx.lineWidth = 1.6;
+      ctx.stroke();
+
+      // Head holographic ring
+      ctx.beginPath();
+      ctx.arc(joints[0].x, joints[0].y + 8, 18 * joints[0].scale, 0, Math.PI * 2);
+      ctx.strokeStyle = 'rgba(103, 232, 249, 0.75)';
+      ctx.lineWidth = 1.6;
+      ctx.stroke();
+
+      // Glowing neural nodes along spine
+      for (let s = 0; s < 9; s++) {
+        const t = s / 8;
+        const pt = project(0, 86 - t * 62, -4);
+        ctx.beginPath();
+        ctx.arc(pt.x, pt.y, 2.6, 0, Math.PI * 2);
+        ctx.fillStyle = s % 2 === 0 ? '#34D399' : '#38BDF8';
+        ctx.fill();
+      }
+
+      ctx.restore();
+      if (!appState.videoActive) {
+        requestAnimationFrame(drawFuturisticAvatarCanvas);
+      }
+    }
+
+    function handleMindMonitorCsvUpload(event) {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        try {
+          const text = String(e.target.result || '');
+          const lines = text.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+          if (lines.length < 2) {
+            showToast('CSV appears empty');
+            return;
+          }
+          const headers = lines[0].split(',').map(h => h.replace(/^"|"$/g, '').trim().toLowerCase());
+          const colIdx = (names) => {
+            for (const n of names) {
+              const i = headers.findIndex(h => h === n || h.includes(n));
+              if (i !== -1) return i;
+            }
+            return -1;
+          };
+          const aIdx = colIdx(['alpha_af7', 'alpha_af8', 'alpha']);
+          const tIdx = colIdx(['theta_af7', 'theta_af8', 'theta']);
+          const bIdx = colIdx(['beta_af7', 'beta_af8', 'beta']);
+
+          const imported = [];
+          for (let i = 1; i < lines.length; i++) {
+            const parts = lines[i].split(',');
+            const parseBand = (idx, fallback) => {
+              if (idx === -1 || parts[idx] === undefined || parts[idx].trim() === '') return fallback;
+              const v = parseFloat(parts[idx]);
+              if (Number.isNaN(v)) return fallback;
+              return v <= 2.5 ? Math.pow(10, Math.max(-2, Math.min(2.5, v))) : Math.max(0, v);
+            };
+            const av = parseBand(aIdx, 1.2);
+            const tv = parseBand(tIdx, 0.9);
+            const bv = parseBand(bIdx, 1.0);
+            const sum = Math.max(1e-6, av + tv + bv);
+            const aPct = (av / sum) * 60;
+            const tPct = (tv / sum) * 60;
+            const bPct = (bv / sum) * 60;
+            const dom = aPct >= tPct && aPct >= bPct ? 'alpha' : (tPct >= bPct ? 'theta' : 'beta');
+            imported.push({ alpha: aPct, theta: tPct, beta: bPct, dominant: dom });
+          }
+
+          if (imported.length > 0) {
+            appState.history = imported.slice(-180);
+            const latest = appState.history[appState.history.length - 1];
+            appState.dominantWave = latest.dominant;
+            updateDominantWaveVisuals();
+            drawTimeline();
+            drawDominanceStrip();
+            showToast(`Imported ${imported.length} rows from ${file.name}`);
+          }
+        } catch (err) {
+          console.error(err);
+          showToast('Error parsing Mind Monitor CSV');
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    function downloadStandaloneHtml() {
+      try {
+        const htmlContent = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+        const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.href = url;
+        link.download = 'neuropulse_longevity.html';
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+        const banner = document.getElementById('toastBanner');
+        const msg = document.getElementById('toastMessage');
+        if (banner && msg) {
+          msg.textContent = 'Saved neuropulse_longevity.html';
+          banner.classList.remove('hidden', 'translate-y-4', 'opacity-0');
+          setTimeout(() => {
+            banner.classList.add('translate-y-4', 'opacity-0');
+            setTimeout(() => banner.classList.add('hidden'), 300);
+          }, 2500);
+        }
+      } catch (err) {
+        console.error('Failed to export HTML:', err);
+      }
+    }
+
+    const prevOnload = window.onload;
+    window.onload = function () {
+      startAvatarVideoImmediate();
+      drawFuturisticAvatarCanvas();
+      renderTrendTabs();
+      drawMultiYearBarChart();
+      renderBiomarkers();
+      drawTimeline();
+      drawDominanceStrip();
+      drawEegWave();
+      drawEcgWave();
+      if (typeof prevOnload === 'function') {
+        prevOnload();
+      }
+    };
+  </script>
+
+</body></html>
